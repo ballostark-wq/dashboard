@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 23:58:10",
+  "updated_at": "2026-12-07 07:15:47",
   "us2y": {
     "value": 4.86,
     "change": 0.0
@@ -133,17 +133,22 @@
         "date": "12-06 12:58"
       },
       {
-        "title": "[전자신문] 수원시, '민관 협력' 화학안전 관리로 장관상…총 15개 사업 추진",
-        "link": "https://www.etnews.com/20261206000121",
-        "date": "12-06 23:32"
+        "title": "[전자신문] 자비스, 'AI 반도체 검사장비' 공략 가속…유리기판 TGV·30나노 X-ray CT로 첨단 패키징 확대",
+        "link": "https://www.etnews.com/20261204000319",
+        "date": "12-07 07:00"
       },
       {
-        "title": "[전자신문] 수원화성 3대 축제 '712억원' 경제효과…이재준 시장 “세계 축제 중심에 세울 것”",
-        "link": "https://www.etnews.com/20261206000120",
-        "date": "12-06 23:18"
+        "title": "[전자신문] AI 확산에 미국 고용시장 양극화…신입은 줄고 베테랑 몸값은 뛰어",
+        "link": "https://www.etnews.com/20261207000007",
+        "date": "12-07 06:41"
       }
     ],
     "domestic": [
+      {
+        "title": "트럼프 \"연준, 금리 대폭 인하해야…인플레 아닌 디플레 있어\"",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448224",
+        "date": "12-07 04:05"
+      },
       {
         "title": "BOJ, 금리 1.5% 인상 방침 정부에 전달…올해 세 차례 인상 전망",
         "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448221",
@@ -162,11 +167,6 @@
       {
         "title": "[외환-주간] 다가온 연말, 연저점 또 낮출까…'美 FOMC·CPI' 대기",
         "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448212",
-        "date": "12-06 13:00"
-      },
-      {
-        "title": "[채권-주간] AI 투심에 출렁인 채권시장…FOMC·국고채 장기물 비중 주목",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448211",
         "date": "12-06 13:00"
       }
     ]
@@ -255,34 +255,34 @@
       "detail": "구리 가격의 지지력은 실물 인프라 설비투자 사이클을 대변합니다."
     },
     "fx": {
-      "badge": "원/달러 1,318원 | 엔/달러 ¥160.9",
-      "title": "원/달러 1,318.1원선과 엔/달러 ¥160.9",
+      "badge": "원/달러 1,317원 | 엔/달러 ¥160.7",
+      "title": "원/달러 1,317.3원선과 엔/달러 ¥160.7",
       "metrics": [
         {
           "id": "usdkrw",
           "name": "원/달러",
-          "val": "1,318.1원",
-          "chg": "+0.13%",
+          "val": "1,317.3원",
+          "chg": "+0.07%",
           "up": true
         },
         {
           "id": "dxy",
           "name": "달러인덱스",
-          "val": "104.90pt",
-          "chg": "-0.13%",
-          "up": false
+          "val": "104.94pt",
+          "chg": "+0.04%",
+          "up": true
         },
         {
           "id": "usdjpy",
           "name": "엔/달러",
-          "val": "¥160.93",
-          "chg": "+0.22%",
-          "up": true
+          "val": "¥160.66",
+          "chg": "-0.17%",
+          "up": false
         }
       ],
       "bullets": [
-        "달러 인덱스 104.9pt - 미국 성장 우위 지속",
-        "엔/달러 160.93엔 - 엔 캐리 트레이드 청산 리스크 모니터링"
+        "달러 인덱스 104.94pt - 미국 성장 우위 지속",
+        "엔/달러 160.66엔 - 엔 캐리 트레이드 청산 리스크 모니터링"
       ],
       "detail": "엔화 및 원화의 변동성은 글로벌 유동성 흐름과 외국인 수급의 핵심 잣대입니다."
     },
@@ -323,16 +323,16 @@
       "change": -1.43
     },
     "usdkrw": {
-      "price": 1318.08,
-      "change": 0.13
+      "price": 1317.32,
+      "change": 0.07
     },
     "dxy": {
-      "price": 104.9,
-      "change": -0.13
+      "price": 104.94,
+      "change": 0.04
     },
     "usdjpy": {
-      "price": 160.93,
-      "change": 0.22
+      "price": 160.66,
+      "change": -0.17
     }
   },
   "history_20d": {
@@ -604,122 +604,122 @@
       {
         "date": "11-10",
         "usdkrw": 1343.84,
-        "dxy": 102.3,
-        "usdjpy": 158.29
-      },
-      {
-        "date": "11-11",
-        "usdkrw": 1341.91,
         "dxy": 101.65,
         "usdjpy": 157.98
       },
       {
-        "date": "11-12",
-        "usdkrw": 1336.26,
+        "date": "11-11",
+        "usdkrw": 1341.91,
         "dxy": 102.23,
         "usdjpy": 158.71
       },
       {
-        "date": "11-13",
-        "usdkrw": 1333.78,
+        "date": "11-12",
+        "usdkrw": 1336.26,
         "dxy": 102.91,
         "usdjpy": 159.73
       },
       {
-        "date": "11-16",
-        "usdkrw": 1333.25,
+        "date": "11-13",
+        "usdkrw": 1333.78,
         "dxy": 103.17,
         "usdjpy": 159.88
       },
       {
-        "date": "11-17",
-        "usdkrw": 1335.67,
+        "date": "11-16",
+        "usdkrw": 1333.25,
         "dxy": 103.41,
         "usdjpy": 159.78
       },
       {
-        "date": "11-18",
-        "usdkrw": 1333.01,
+        "date": "11-17",
+        "usdkrw": 1335.67,
         "dxy": 103.55,
         "usdjpy": 159.52
       },
       {
-        "date": "11-19",
-        "usdkrw": 1330.4,
+        "date": "11-18",
+        "usdkrw": 1333.01,
         "dxy": 103.49,
         "usdjpy": 159.5
       },
       {
-        "date": "11-20",
-        "usdkrw": 1334.79,
+        "date": "11-19",
+        "usdkrw": 1330.4,
         "dxy": 103.86,
         "usdjpy": 159.38
       },
       {
-        "date": "11-23",
-        "usdkrw": 1344.31,
+        "date": "11-20",
+        "usdkrw": 1334.79,
         "dxy": 103.9,
         "usdjpy": 159.71
       },
       {
-        "date": "11-24",
-        "usdkrw": 1341.02,
+        "date": "11-23",
+        "usdkrw": 1344.31,
         "dxy": 103.81,
         "usdjpy": 158.93
       },
       {
-        "date": "11-25",
-        "usdkrw": 1342.65,
+        "date": "11-24",
+        "usdkrw": 1341.02,
         "dxy": 104.32,
         "usdjpy": 159.01
       },
       {
-        "date": "11-26",
-        "usdkrw": 1342.97,
+        "date": "11-25",
+        "usdkrw": 1342.65,
         "dxy": 103.81,
         "usdjpy": 159.26
       },
       {
-        "date": "11-27",
-        "usdkrw": 1343.53,
+        "date": "11-26",
+        "usdkrw": 1342.97,
         "dxy": 103.67,
         "usdjpy": 159.21
       },
       {
-        "date": "11-30",
-        "usdkrw": 1331.47,
+        "date": "11-27",
+        "usdkrw": 1343.53,
         "dxy": 104.01,
         "usdjpy": 159.28
       },
       {
-        "date": "12-01",
-        "usdkrw": 1323.98,
+        "date": "11-30",
+        "usdkrw": 1331.47,
         "dxy": 104.39,
         "usdjpy": 159.56
       },
       {
-        "date": "12-02",
-        "usdkrw": 1327.48,
+        "date": "12-01",
+        "usdkrw": 1323.98,
         "dxy": 104.72,
         "usdjpy": 159.61
       },
       {
-        "date": "12-03",
-        "usdkrw": 1325.58,
+        "date": "12-02",
+        "usdkrw": 1327.48,
         "dxy": 104.84,
         "usdjpy": 160.71
       },
       {
-        "date": "12-04",
-        "usdkrw": 1316.39,
+        "date": "12-03",
+        "usdkrw": 1325.58,
         "dxy": 105.04,
         "usdjpy": 160.58
       },
       {
-        "date": "12-06",
-        "usdkrw": 1318.08,
+        "date": "12-04",
+        "usdkrw": 1316.39,
         "dxy": 104.9,
         "usdjpy": 160.93
+      },
+      {
+        "date": "12-06",
+        "usdkrw": 1317.32,
+        "dxy": 104.94,
+        "usdjpy": 160.66
       }
     ],
     "oil": [
@@ -827,7 +827,7 @@
   },
   "calendar_3w": {
     "w1": {
-      "title": "이번 주 (11/30 ~ 12/06)",
+      "title": "이번 주 (12/07 ~ 12/13)",
       "macro": [
         {
           "date": "12-09 7:00pm",
@@ -859,24 +859,40 @@
     }
   },
   "humanities": {
-    "history_date": "2026-12-06",
+    "history_date": "2026-12-07",
     "history": {
-      "era": "1076년 ~ 1455년 (1127년)",
-      "region": "세계",
-      "year": "1127년",
-      "title": "[1127년] [세계] 북송 멸망, 남송 건국(∼1279)",
-      "summary": "1127년 - 북송 멸망, 남송 건국(∼1279)",
+      "era": "1466년 ~ 1699년 (1610년)",
+      "region": "한국",
+      "year": "1610년",
+      "title": "[1610년] [한국] 「동의보감」 완성",
+      "summary": "1610년 - 「동의보감」 완성",
       "bullets": [
-        "발생 연대: 1127년 (세계사)",
-        "북송 멸망, 남송 건국(∼1279)",
+        "발생 연대: 1610년 (한국사)",
+        "「동의보감」 완성",
         "당대 세력 균형 및 정치·경제적 제도 변화 반영"
       ],
-      "insight": "1127년의 글로벌 사건은 당시 지역 경제와 문명 교류의 네트워크 구조를 변화시킨 중요한 분기점입니다.",
-      "ref_title": "위키백과 세계사 연표: 1076년 ~ 1455년 (1127년)",
-      "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1076%EB%85%84_~_1455%EB%85%84:~:text=1127",
+      "insight": "1610년 한국사의 전개는 한반도 내부 정세와 동아시아 대외 관계의 흐름을 결정지은 핵심 분기점입니다.",
+      "ref_title": "위키백과 세계사 연표: 1466년 ~ 1699년 (1610년)",
+      "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1466%EB%85%84_~_1699%EB%85%84:~:text=1610",
       "d_day": "오늘"
     },
     "history_5d": [
+      {
+        "era": "1466년 ~ 1699년 (1610년)",
+        "region": "한국",
+        "year": "1610년",
+        "title": "[1610년] [한국] 「동의보감」 완성",
+        "summary": "1610년 - 「동의보감」 완성",
+        "bullets": [
+          "발생 연대: 1610년 (한국사)",
+          "「동의보감」 완성",
+          "당대 세력 균형 및 정치·경제적 제도 변화 반영"
+        ],
+        "insight": "1610년 한국사의 전개는 한반도 내부 정세와 동아시아 대외 관계의 흐름을 결정지은 핵심 분기점입니다.",
+        "ref_title": "위키백과 세계사 연표: 1466년 ~ 1699년 (1610년)",
+        "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1466%EB%85%84_~_1699%EB%85%84:~:text=1610",
+        "d_day": "오늘"
+      },
       {
         "era": "1076년 ~ 1455년 (1127년)",
         "region": "세계",
@@ -891,7 +907,7 @@
         "insight": "1127년의 글로벌 사건은 당시 지역 경제와 문명 교류의 네트워크 구조를 변화시킨 중요한 분기점입니다.",
         "ref_title": "위키백과 세계사 연표: 1076년 ~ 1455년 (1127년)",
         "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1076%EB%85%84_~_1455%EB%85%84:~:text=1127",
-        "d_day": "오늘"
+        "d_day": "D-1"
       },
       {
         "era": "1924년 ~ 1972년 (1930년)",
@@ -907,7 +923,7 @@
         "insight": "1930년 한국사의 전개는 한반도 내부 정세와 동아시아 대외 관계의 흐름을 결정지은 핵심 분기점입니다.",
         "ref_title": "위키백과 세계사 연표: 1924년 ~ 1972년 (1930년)",
         "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1924%EB%85%84_~_1972%EB%85%84:~:text=1930",
-        "d_day": "D-1"
+        "d_day": "D-2"
       },
       {
         "era": "1924년 ~ 1972년 (1930년)",
@@ -923,7 +939,7 @@
         "insight": "1930년의 글로벌 사건은 당시 지역 경제와 문명 교류의 네트워크 구조를 변화시킨 중요한 분기점입니다.",
         "ref_title": "위키백과 세계사 연표: 1924년 ~ 1972년 (1930년)",
         "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1924%EB%85%84_~_1972%EB%85%84:~:text=1930",
-        "d_day": "D-2"
+        "d_day": "D-3"
       },
       {
         "era": "1076년 ~ 1455년 (1347년)",
@@ -939,90 +955,140 @@
         "insight": "1347년의 글로벌 사건은 당시 지역 경제와 문명 교류의 네트워크 구조를 변화시킨 중요한 분기점입니다.",
         "ref_title": "위키백과 세계사 연표: 1076년 ~ 1455년 (1347년)",
         "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1076%EB%85%84_~_1455%EB%85%84:~:text=1347",
-        "d_day": "D-3"
-      },
-      {
-        "era": "1924년 ~ 1972년 (1926년)",
-        "region": "한국",
-        "year": "1926년",
-        "title": "[1926년] [한국] 6·10 만세운동",
-        "summary": "1926년 - 6·10 만세운동",
-        "bullets": [
-          "발생 연대: 1926년 (한국사)",
-          "6·10 만세운동",
-          "당대 세력 균형 및 정치·경제적 제도 변화 반영"
-        ],
-        "insight": "1926년 한국사의 전개는 한반도 내부 정세와 동아시아 대외 관계의 흐름을 결정지은 핵심 분기점입니다.",
-        "ref_title": "위키백과 세계사 연표: 1924년 ~ 1972년 (1926년)",
-        "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1924%EB%85%84_~_1972%EB%85%84:~:text=1926",
         "d_day": "D-4"
       }
     ],
     "polyglot": {
-      "theme": "일상생활: 수면",
-      "meaning": "낮잠 잠깐만 잘게.",
+      "theme": "안부 확인 (Q&A)",
+      "type": "기초",
+      "meaning": "Q: 잘 지내세요? / A: 네, 아주 잘 지내요.",
       "translations": {
         "en": {
           "code": "en-US",
           "name": "영어",
           "flag": "🇺🇸",
-          "text": "I'll take a short nap.",
-          "roman": ""
+          "text": "How are you doing? - I'm doing great, thank you.",
+          "roman": "하우 아 유 두잉? - 아임 두잉 그레이트, 땡큐."
         },
         "ja": {
           "code": "ja-JP",
           "name": "일본어",
           "flag": "🇯🇵",
-          "text": "ちょっと仮眠をとるね。",
-          "roman": "Chotto kamin o toru ne."
+          "text": "お元気ですか？ - はい、とても元気です。",
+          "roman": "오겐키 데스 카? - 하이, 토테모 겐키 데스."
         },
         "zh": {
           "code": "zh-CN",
           "name": "중국어",
           "flag": "🇨🇳",
-          "text": "我去小眯一会儿。",
-          "roman": "Wǒ qù xiǎomī yīhuìr."
+          "text": "你最近好吗？ - 我很好，谢谢你。",
+          "roman": "니 쭈이진 하오 마? - 워 헌 하오, 셰셰 니."
         },
         "fr": {
           "code": "fr-FR",
           "name": "프랑스어",
           "flag": "🇫🇷",
-          "text": "Je vais faire un petit somme.",
-          "roman": ""
+          "text": "Comment allez-vous ? - Je vais très bien, merci.",
+          "roman": "코망 탈레 부? - 즈 베 트레 비앙, 메르시."
         },
         "de": {
           "code": "de-DE",
           "name": "독일어",
           "flag": "🇩🇪",
-          "text": "Ich mache ein kurzes Nickerchen.",
-          "roman": ""
+          "text": "Wie geht es Ihnen? - Mir geht es sehr gut, danke.",
+          "roman": "비 게트 에스 이넨? - 미어 게트 에스 제어 구트, 당케."
         },
         "es": {
           "code": "es-ES",
           "name": "스페인어",
           "flag": "🇪🇸",
-          "text": "Me voy a echar una pequeña siesta.",
-          "roman": ""
+          "text": "¿Cómo estás? - Estoy muy bien, gracias.",
+          "roman": "꼬모 에스따스? - 에스또이 무이 비엔, 그라시아스."
         },
         "ar": {
           "code": "ar-SA",
           "name": "아랍어",
           "flag": "🇸🇦",
-          "text": "سآخذ قيلولة سريعة.",
-          "roman": "Sa-ākhudhu qaylūlah sarī'ah."
+          "text": "كيف حالك؟ - أنا بخير جداً، شكراً لك.",
+          "roman": "카이파 할룩? - 아나 비카이린 짓단, 슈크란 라크."
         },
         "ru": {
           "code": "ru-RU",
           "name": "러시아어",
           "flag": "🇷🇺",
-          "text": "Я вздремну часок.",
-          "roman": "Ya vzdremnu chasok."
+          "text": "Как ваши дела? - У меня всё отлично, спасибо.",
+          "roman": "깍 바시 딜라? - 우 미냐 프쇼 아트리치나, 스파시바."
         }
       },
-      "pool_type": "일상",
+      "pool_type": "기초",
       "d_day": "오늘"
     },
     "polyglot_5d": [
+      {
+        "theme": "안부 확인 (Q&A)",
+        "type": "기초",
+        "meaning": "Q: 잘 지내세요? / A: 네, 아주 잘 지내요.",
+        "translations": {
+          "en": {
+            "code": "en-US",
+            "name": "영어",
+            "flag": "🇺🇸",
+            "text": "How are you doing? - I'm doing great, thank you.",
+            "roman": "하우 아 유 두잉? - 아임 두잉 그레이트, 땡큐."
+          },
+          "ja": {
+            "code": "ja-JP",
+            "name": "일본어",
+            "flag": "🇯🇵",
+            "text": "お元気ですか？ - はい、とても元気です。",
+            "roman": "오겐키 데스 카? - 하이, 토테모 겐키 데스."
+          },
+          "zh": {
+            "code": "zh-CN",
+            "name": "중국어",
+            "flag": "🇨🇳",
+            "text": "你最近好吗？ - 我很好，谢谢你。",
+            "roman": "니 쭈이진 하오 마? - 워 헌 하오, 셰셰 니."
+          },
+          "fr": {
+            "code": "fr-FR",
+            "name": "프랑스어",
+            "flag": "🇫🇷",
+            "text": "Comment allez-vous ? - Je vais très bien, merci.",
+            "roman": "코망 탈레 부? - 즈 베 트레 비앙, 메르시."
+          },
+          "de": {
+            "code": "de-DE",
+            "name": "독일어",
+            "flag": "🇩🇪",
+            "text": "Wie geht es Ihnen? - Mir geht es sehr gut, danke.",
+            "roman": "비 게트 에스 이넨? - 미어 게트 에스 제어 구트, 당케."
+          },
+          "es": {
+            "code": "es-ES",
+            "name": "스페인어",
+            "flag": "🇪🇸",
+            "text": "¿Cómo estás? - Estoy muy bien, gracias.",
+            "roman": "꼬모 에스따스? - 에스또이 무이 비엔, 그라시아스."
+          },
+          "ar": {
+            "code": "ar-SA",
+            "name": "아랍어",
+            "flag": "🇸🇦",
+            "text": "كيف حالك؟ - أنا بخير جداً، شكراً لك.",
+            "roman": "카이파 할룩? - 아나 비카이린 짓단, 슈크란 라크."
+          },
+          "ru": {
+            "code": "ru-RU",
+            "name": "러시아어",
+            "flag": "🇷🇺",
+            "text": "Как ваши дела? - У меня всё отлично, спасибо.",
+            "roman": "깍 바시 딜라? - 우 미냐 프쇼 아트리치나, 스파시바."
+          }
+        },
+        "pool_type": "기초",
+        "d_day": "오늘"
+      },
       {
         "theme": "일상생활: 수면",
         "meaning": "낮잠 잠깐만 잘게.",
@@ -1085,7 +1151,7 @@
           }
         },
         "pool_type": "일상",
-        "d_day": "오늘"
+        "d_day": "D-1"
       },
       {
         "theme": "소통 배려",
@@ -1150,7 +1216,7 @@
           }
         },
         "pool_type": "기초",
-        "d_day": "D-1"
+        "d_day": "D-2"
       },
       {
         "theme": "일상생활: 수면",
@@ -1214,7 +1280,7 @@
           }
         },
         "pool_type": "일상",
-        "d_day": "D-2"
+        "d_day": "D-3"
       },
       {
         "theme": "동의 및 수락",
@@ -1279,84 +1345,20 @@
           }
         },
         "pool_type": "기초",
-        "d_day": "D-3"
-      },
-      {
-        "theme": "일상생활: 수면",
-        "meaning": "나 오늘 늦잠 잤어.",
-        "translations": {
-          "en": {
-            "code": "en-US",
-            "name": "영어",
-            "flag": "🇺🇸",
-            "text": "I slept in.",
-            "roman": ""
-          },
-          "ja": {
-            "code": "ja-JP",
-            "name": "일본어",
-            "flag": "🇯🇵",
-            "text": "今日は朝寝坊しちゃった。",
-            "roman": "Kyō wa asanebō shichatta."
-          },
-          "zh": {
-            "code": "zh-CN",
-            "name": "중국어",
-            "flag": "🇨🇳",
-            "text": "我今天睡懒觉了。",
-            "roman": "Wǒ jīntiān shuì lǎnjiào le."
-          },
-          "fr": {
-            "code": "fr-FR",
-            "name": "프랑스어",
-            "flag": "🇫🇷",
-            "text": "J'ai fait la grasse matinée.",
-            "roman": ""
-          },
-          "de": {
-            "code": "de-DE",
-            "name": "독일어",
-            "flag": "🇩🇪",
-            "text": "Ich habe heute ausgeschlafen.",
-            "roman": ""
-          },
-          "es": {
-            "code": "es-ES",
-            "name": "스페인어",
-            "flag": "🇪🇸",
-            "text": "Se me pegaron las sábanas hoy.",
-            "roman": ""
-          },
-          "ar": {
-            "code": "ar-SA",
-            "name": "아랍어",
-            "flag": "🇸🇦",
-            "text": "استغرقت في النوم طويلاً اليوم.",
-            "roman": "Istaghraqtu fī an-nawmi ṭawīlan al-yawm."
-          },
-          "ru": {
-            "code": "ru-RU",
-            "name": "러시아어",
-            "flag": "🇷🇺",
-            "text": "Я сегодня подольше поспал (проспал).",
-            "roman": "Ya segodnya podol'she pospal (prospal)."
-          }
-        },
-        "pool_type": "일상",
         "d_day": "D-4"
       }
     ],
     "philosophy": {
-      "thinker": "니콜로 마키아벨리 (Niccolò Machiavelli)",
-      "era": "15~16세기 르네상스 이탈리아",
-      "concept": "비르투(Virtù)와 포르투나(Fortuna)",
-      "quote": "“군주는 사랑받는 존재가 되기보다 두려운 존재가 되는 편이 훨씬 안전하다.”",
+      "thinker": "투키디데스 (Thucydides)",
+      "era": "기원전 5세기 고대 그리스",
+      "concept": "투키디데스 함정 (Thucydides Trap)",
+      "quote": "“전쟁을 불가피하게 만든 것은 아테네의 부상과 그로 인해 스파르타에 심어진 두려움이었다.”",
       "bullets": [
-        "운명의 여신(포르투나)은 거친 강물과 같아, 평소 제방을 쌓아둔 역량(비르투) 있는 자만이 다스릴 수 있음",
-        "이상적 도덕주의를 탈피하여 권력과 인간 본성의 비정한 실재(Realpolitik)를 통찰",
-        "국가의 존립과 지속 가능성을 위해 냉철한 결단과 제도적 강제력을 중시"
+        "급부상하는 신흥 강국과 기존 지배 패권국 사이의 구조적 긴장과 충돌 역학 분석",
+        "국가 행동을 지배하는 3대 근본 동기: 공포(Fear), 명예(Honor), 이익(Interest)",
+        "동맹 네트워크의 확장과 오판이 국지적 갈등을 세계대전급 파국으로 확대시키는 경로 증명"
       ],
-      "application": "미·중 기술 패권 및 공급망 재편 속에서 명분보다 국가의 실익과 독점적 기술 안보를 우선시해야 하는 현대 지정학의 핵심 잣대를 제공합니다."
+      "application": "반도체·AI 인프라를 둘러싼 패권국 간의 배타적 경제 블록화와 전략적 수출 통제 조치의 기저에 깔린 근본 동기를 설명합니다."
     }
   },
   "trends": {
@@ -1415,53 +1417,53 @@
     "namu_rank": [
       {
         "rank": 1,
-        "title": "부부, 청와대 입주 완료",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EB%B6%80%EB%B6%80%2C%20%EC%B2%AD%EC%99%80%EB%8C%80%20%EC%9E%85%EC%A3%BC%20%EC%99%84%EB%A3%8C"
+        "title": "이스라엘 아이젠코트, 새 정부 구성",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%9D%B4%EC%8A%A4%EB%9D%BC%EC%97%98%20%EC%95%84%EC%9D%B4%EC%A0%A0%EC%BD%94%ED%8A%B8%2C%20%EC%83%88%20%EC%A0%95%EB%B6%80%20%EA%B5%AC%EC%84%B1"
       },
       {
         "rank": 2,
+        "title": "대법원 중개사 보증금 설명 의무",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EB%8C%80%EB%B2%95%EC%9B%90%20%EC%A4%91%EA%B0%9C%EC%82%AC%20%EB%B3%B4%EC%A6%9D%EA%B8%88%20%EC%84%A4%EB%AA%85%20%EC%9D%98%EB%AC%B4"
+      },
+      {
+        "rank": 3,
         "title": "신의 구슬",
         "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%8B%A0%EC%9D%98%20%EA%B5%AC%EC%8A%AC"
       },
       {
-        "rank": 3,
-        "title": "한준호 경솔한 사과",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%ED%95%9C%EC%A4%80%ED%98%B8%20%EA%B2%BD%EC%86%94%ED%95%9C%20%EC%82%AC%EA%B3%BC"
-      },
-      {
         "rank": 4,
-        "title": "제5차 국가철도망 계획 반영",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%A0%9C5%EC%B0%A8%20%EA%B5%AD%EA%B0%80%EC%B2%A0%EB%8F%84%EB%A7%9D%20%EA%B3%84%ED%9A%8D%20%EB%B0%98%EC%98%81"
+        "title": "사우디 드론 공격",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%82%AC%EC%9A%B0%EB%94%94%20%EB%93%9C%EB%A1%A0%20%EA%B3%B5%EA%B2%A9"
       },
       {
         "rank": 5,
-        "title": "나이지리아 무장 습격 사망",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EB%82%98%EC%9D%B4%EC%A7%80%EB%A6%AC%EC%95%84%20%EB%AC%B4%EC%9E%A5%20%EC%8A%B5%EA%B2%A9%20%EC%82%AC%EB%A7%9D"
+        "title": "엔비디아",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84"
       },
       {
         "rank": 6,
-        "title": "이스라엘 아이젠코트 연정 시한",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%9D%B4%EC%8A%A4%EB%9D%BC%EC%97%98%20%EC%95%84%EC%9D%B4%EC%A0%A0%EC%BD%94%ED%8A%B8%20%EC%97%B0%EC%A0%95%20%EC%8B%9C%ED%95%9C"
+        "title": "유튜버 햄지 결혼 발표",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%9C%A0%ED%8A%9C%EB%B2%84%20%ED%96%84%EC%A7%80%20%EA%B2%B0%ED%98%BC%20%EB%B0%9C%ED%91%9C"
       },
       {
         "rank": 7,
-        "title": "기프트 3.8% 출발 김우빈 변신",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B8%B0%ED%94%84%ED%8A%B8%203.8%25%20%EC%B6%9C%EB%B0%9C%20%EA%B9%80%EC%9A%B0%EB%B9%88%20%EB%B3%80%EC%8B%A0"
+        "title": "원태인 4년 195억 계약",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%9B%90%ED%83%9C%EC%9D%B8%204%EB%85%84%20195%EC%96%B5%20%EA%B3%84%EC%95%BD"
       },
       {
         "rank": 8,
-        "title": "강금실 국보법 폐지, 현명하지 않아",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B0%95%EA%B8%88%EC%8B%A4%20%EA%B5%AD%EB%B3%B4%EB%B2%95%20%ED%8F%90%EC%A7%80%2C%20%ED%98%84%EB%AA%85%ED%95%98%EC%A7%80%20%EC%95%8A%EC%95%84"
+        "title": "전투기",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%A0%84%ED%88%AC%EA%B8%B0"
       },
       {
         "rank": 9,
-        "title": "하투하 유하",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%ED%95%98%ED%88%AC%ED%95%98%20%EC%9C%A0%ED%95%98"
+        "title": "강금실 국가보안법 폐지",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B0%95%EA%B8%88%EC%8B%A4%20%EA%B5%AD%EA%B0%80%EB%B3%B4%EC%95%88%EB%B2%95%20%ED%8F%90%EC%A7%80"
       },
       {
         "rank": 10,
-        "title": "공소청 개인정보 유출",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B3%B5%EC%86%8C%EC%B2%AD%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C"
+        "title": "미군 이란 봉쇄 유조선 무력화",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EB%AF%B8%EA%B5%B0%20%EC%9D%B4%EB%9E%80%20%EB%B4%89%EC%87%84%20%EC%9C%A0%EC%A1%B0%EC%84%A0%20%EB%AC%B4%EB%A0%A5%ED%99%94"
       }
     ],
     "youtube_popular": [
@@ -1469,7 +1471,7 @@
         "rank": 1,
         "title": "Love is Blind (Feat. Jung Kook of BTS)",
         "channel": "CODE KUNST - Topic",
-        "views": "616만회",
+        "views": "650만회",
         "thumb": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=12s3TIigzeI"
       },
@@ -1477,23 +1479,23 @@
         "rank": 2,
         "title": "와.. 이건 진짜 소름 돋았습니다... ≪어벤져스: 둠스데이≫ 새로운 예고편 클립 분석 & 떡밥 총정리",
         "channel": "무비띵크_Movie Think",
-        "views": "74만회",
+        "views": "107만회",
         "thumb": "https://i.ytimg.com/vi/Tu6vheGR9e4/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=Tu6vheGR9e4"
       },
       {
         "rank": 3,
-        "title": "'모먼트 13카 강화' AC밀란 종결팀 완성해버린 김민교 ㄷㄷ..",
-        "channel": "튜브김민교",
-        "views": "34만회",
-        "thumb": "https://i.ytimg.com/vi/n049ExL9zdM/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=n049ExL9zdM"
+        "title": "1옵션에서 5옵션으로, \"부담감을 내려놓은 스맵\" | 2026 SLL WINTER EP.01",
+        "channel": "스맵",
+        "views": "40만회",
+        "thumb": "https://i.ytimg.com/vi/tZ9UWtlzpTY/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=tZ9UWtlzpTY"
       },
       {
         "rank": 4,
         "title": "One Love Heals Another",
         "channel": "Jung Yi Han - Topic",
-        "views": "15만회",
+        "views": "21만회",
         "thumb": "https://i.ytimg.com/vi/3ojUPaBrsOI/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=3ojUPaBrsOI"
       },
@@ -1501,7 +1503,7 @@
         "rank": 5,
         "title": "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel",
         "channel": "MovieGasm‍․com",
-        "views": "78만회",
+        "views": "186만회",
         "thumb": "https://i.ytimg.com/vi/ULq_c8vdXSs/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=ULq_c8vdXSs"
       },
@@ -1509,7 +1511,7 @@
         "rank": 6,
         "title": "페이커의 그림 교실",
         "channel": "T1",
-        "views": "67만회",
+        "views": "92만회",
         "thumb": "https://i.ytimg.com/vi/idea5zqo020/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=idea5zqo020"
       },
@@ -1517,7 +1519,7 @@
         "rank": 7,
         "title": "유령열차 (Ghost Train) / 하츠네 미쿠・카사네 테토",
         "channel": "TRAP CHICK 트랩칙",
-        "views": "98만회",
+        "views": "124만회",
         "thumb": "https://i.ytimg.com/vi/Vt-iCfowxfI/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=Vt-iCfowxfI"
       },
@@ -1531,17 +1533,17 @@
       },
       {
         "rank": 9,
-        "title": "이 병원엔 충격적인 진실이 숨겨져있었다. (나빠 종합병원 2화)",
-        "channel": "멜로우TV",
-        "views": "50만회",
-        "thumb": "https://i.ytimg.com/vi/gLMO4QQWw0c/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=gLMO4QQWw0c"
+        "title": "'모먼트 13카 강화' AC밀란 종결팀 완성해버린 김민교 ㄷㄷ..",
+        "channel": "튜브김민교",
+        "views": "40만회",
+        "thumb": "https://i.ytimg.com/vi/n049ExL9zdM/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=n049ExL9zdM"
       },
       {
         "rank": 10,
         "title": "BIGBANG - ‘기립 (GiiiRIP)’ PERFORMANCE VIDEO",
         "channel": "BIGBANG",
-        "views": "157만회",
+        "views": "164만회",
         "thumb": "https://i.ytimg.com/vi/EWLIVoDJ26s/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=EWLIVoDJ26s"
       }
