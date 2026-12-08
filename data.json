@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-08 12:55:13",
+  "updated_at": "2026-12-09 00:04:06",
   "us2y": {
     "value": 4.79,
     "change": 0.0
   },
   "us5y": {
     "value": 4.84,
-    "change": -0.02
+    "change": 0.0
   },
   "us10y": {
     "value": 5.0,
-    "change": -0.02
+    "change": 0.0
   },
   "us30y": {
-    "value": 5.37,
-    "change": -0.01
+    "value": 5.35,
+    "change": -0.02
   },
   "spread": {
     "value": 21,
     "status": "정상화 (우상향)"
   },
   "vix": {
-    "value": 23.26,
-    "change": 7.34
+    "value": 22.1,
+    "change": -4.99
   },
   "tech_news": [
     {
@@ -118,56 +118,56 @@
     ],
     "tech": [
       {
-        "title": "[디일렉] 서홍석 신성이엔지 전무, 부사장 승진",
-        "link": "https://www.thelec.kr/news/articleView.html?idxno=66466",
-        "date": "12-08 08:27"
+        "title": "[디일렉] 코오롱베니트, 제조 AX 수요·공급 중개 플랫폼 'AXeed' 발표",
+        "link": "https://www.thelec.kr/news/articleView.html?idxno=66549",
+        "date": "12-08 18:21"
       },
       {
-        "title": "[디일렉] 이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시",
-        "link": "https://www.thelec.kr/news/articleView.html?idxno=66469",
-        "date": "12-08 08:08"
+        "title": "[디일렉] 모빌테크, 이기종 다중로봇 통합 피지컬 AI 개발…한진 물류터미널에서 실증",
+        "link": "https://www.thelec.kr/news/articleView.html?idxno=66547",
+        "date": "12-08 18:14"
       },
       {
-        "title": "[디일렉] KAI, 미래 육군 항공 비전 제시",
-        "link": "https://www.thelec.kr/news/articleView.html?idxno=66493",
-        "date": "12-08 07:50"
+        "title": "[디일렉] LG CNS 클라우드PC 침해 의심...VDI 공급업체 '노심초사'",
+        "link": "https://www.thelec.kr/news/articleView.html?idxno=66537",
+        "date": "12-08 18:08"
       },
       {
-        "title": "[전자신문] [ET포토] 류승룡-박해준, '형제의 의기투합'",
-        "link": "https://www.etnews.com/20261208000227",
-        "date": "12-08 12:31"
+        "title": "[전자신문] [ET포토] 크리스 햄스워스, '모태 테토남'",
+        "link": "https://www.etnews.com/20261209000001",
+        "date": "12-09 00:02"
       },
       {
-        "title": "[전자신문] [ET포토] 류승룡, '장수를 지킨다'",
-        "link": "https://www.etnews.com/20261208000226",
-        "date": "12-08 12:29"
+        "title": "[전자신문] 삼성·젠틀몬스터 'AI 안경' 10일 출격...통역·사물인식 성능 놀라워",
+        "link": "https://www.etnews.com/20261208000346",
+        "date": "12-09 00:00"
       }
     ],
     "domestic": [
       {
-        "title": "BNP파리바 \"ECB, 다음주 금리 인상이 마지막…인플레 2028년 2% 도달\"",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448540",
-        "date": "12-08 12:31"
+        "title": "ECB 수석 이코노미스트 12월 금리 인상 지지 시사…\"에너지 문제 변함없어\"",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448622",
+        "date": "12-08 23:45"
       },
       {
-        "title": "RBA 앞두고 호주 금리 강세…국고 10년 5bp↓(상보)",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448538",
-        "date": "12-08 12:12"
+        "title": "달러-원, 뉴욕장서 1,310원 후반대 거래",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448621",
+        "date": "12-08 23:44"
       },
       {
-        "title": "10년 국채선물 반빅 상승…RBA 앞두고 호주 금리 강세",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448537",
-        "date": "12-08 12:02"
+        "title": "미 달러화 강세…기술주 저가매수 속 美 국채 10년물 5% 돌파",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448620",
+        "date": "12-08 23:31"
       },
       {
-        "title": "'결선 나가면 르펜과 동률'…리스나르 돌풍에 佛-獨 스프레드 곤두박질",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448525",
-        "date": "12-08 11:40"
+        "title": "美 11월 NFIB 소기업 낙관지수 95.2…2024년 10월 이후 최저",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448619",
+        "date": "12-08 23:07"
       },
       {
-        "title": "한국자금중개, 혜화동에 김장김치·담요 나눔…\"따뜻한 겨울나기\"",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448524",
-        "date": "12-08 11:33"
+        "title": "달러-원, 런던장서 10원 이상 급등…커스터디·역외 매수(상보)",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448611",
+        "date": "12-08 19:26"
       }
     ]
   },
@@ -198,8 +198,8 @@
           "id": "us10y",
           "name": "10년물",
           "val": "5.00%",
-          "chg": "-0.02%",
-          "up": false
+          "chg": "+0.00%",
+          "up": true
         },
         {
           "id": "us2y",
@@ -211,95 +211,95 @@
         {
           "id": "us30y",
           "name": "30년물",
-          "val": "5.37%",
-          "chg": "-0.01%",
+          "val": "5.35%",
+          "chg": "-0.02%",
           "up": false
         }
       ],
       "bullets": [
         "10년물 5.0%와 2년물 4.79% 형성으로 스프레드 +21 bp 유지",
-        "초장기 30년물 5.37%선 안착 속 재정 적자 발행에 따른 기간 프리미엄"
+        "초장기 30년물 5.35%선 안착 속 재정 적자 발행에 따른 기간 프리미엄"
       ],
       "detail": "10Y-2Y 스프레드가 +21 bp로 정상 우상향 흐름을 나타내며 침체 우려가 완화되고 있습니다."
     },
     "commodities": {
-      "badge": "구리 $5.63",
-      "title": "닥터 코퍼 $5.63선 및 귀금속 헤지 수요",
+      "badge": "구리 $5.58",
+      "title": "닥터 코퍼 $5.58선 및 귀금속 헤지 수요",
       "metrics": [
         {
           "id": "copper",
           "name": "구리(동)",
-          "val": "$5.63",
-          "chg": "+2.93%",
+          "val": "$5.58",
+          "chg": "+2.01%",
           "up": true
         },
         {
           "id": "gold",
           "name": "금(Gold)",
-          "val": "$3,809.4",
-          "chg": "+0.65%",
+          "val": "$3,808.9",
+          "chg": "+0.64%",
           "up": true
         },
         {
           "id": "silver",
           "name": "은(Silver)",
-          "val": "$46.04",
-          "chg": "+3.16%",
+          "val": "$45.53",
+          "chg": "+2.02%",
           "up": true
         }
       ],
       "bullets": [
-        "구리 $5.63/lb (+2.93%) - AI 전력망 설비 수요 반영",
-        "금 $3,809/oz, 은 $46.04/oz - 통화가치 헤지"
+        "구리 $5.58/lb (+2.01%) - AI 전력망 설비 수요 반영",
+        "금 $3,809/oz, 은 $45.53/oz - 통화가치 헤지"
       ],
       "detail": "구리 가격의 지지력은 실물 인프라 설비투자 사이클을 대변합니다."
     },
     "fx": {
-      "badge": "원/달러 1,319원 | 엔/달러 ¥160.4",
-      "title": "원/달러 1,318.8원선과 엔/달러 ¥160.4",
+      "badge": "원/달러 1,320원 | 엔/달러 ¥160.8",
+      "title": "원/달러 1,319.8원선과 엔/달러 ¥160.8",
       "metrics": [
         {
           "id": "usdkrw",
           "name": "원/달러",
-          "val": "1,318.8원",
-          "chg": "+0.22%",
+          "val": "1,319.8원",
+          "chg": "+0.30%",
           "up": true
         },
         {
           "id": "dxy",
           "name": "달러인덱스",
-          "val": "104.74pt",
-          "chg": "+0.10%",
+          "val": "104.83pt",
+          "chg": "+0.18%",
           "up": true
         },
         {
           "id": "usdjpy",
           "name": "엔/달러",
-          "val": "¥160.44",
-          "chg": "-0.19%",
-          "up": false
+          "val": "¥160.75",
+          "chg": "+0.01%",
+          "up": true
         }
       ],
       "bullets": [
-        "달러 인덱스 104.74pt - 미국 성장 우위 지속",
-        "엔/달러 160.44엔 - 엔 캐리 트레이드 청산 리스크 모니터링"
+        "달러 인덱스 104.83pt - 미국 성장 우위 지속",
+        "엔/달러 160.75엔 - 엔 캐리 트레이드 청산 리스크 모니터링"
       ],
       "detail": "엔화 및 원화의 변동성은 글로벌 유동성 흐름과 외국인 수급의 핵심 잣대입니다."
     },
     "oil": {
-      "badge": "WTI $81.28",
-      "title": "WTI 배럴당 $81.28선 박스권 안정",
+      "badge": "WTI $82.04",
+      "title": "WTI 배럴당 $82.04선 박스권 안정",
       "metrics": [
         {
           "id": "wti",
           "name": "WTI 원유",
-          "val": "$81.28",
-          "chg": "-0.38%",
-          "up": false
+          "val": "$82.04",
+          "chg": "+0.55%",
+          "up": true
         }
       ],
       "bullets": [
-        "WTI 선물 $81.28/배럴 - 에너지 원가 압박 경감",
+        "WTI 선물 $82.04/배럴 - 에너지 원가 압박 경감",
         "유가 안정세로 헤드라인 인플레이션 자극 제한"
       ],
       "detail": "유가 안정은 제조업 마진을 방어해주는 핵심 요인입니다."
@@ -307,43 +307,36 @@
   },
   "indicators": {
     "copper": {
-      "price": 5.63,
-      "change": 2.93
+      "price": 5.58,
+      "change": 2.01
     },
     "gold": {
-      "price": 3809.4,
-      "change": 0.65
+      "price": 3808.9,
+      "change": 0.64
     },
     "silver": {
-      "price": 46.04,
-      "change": 3.16
+      "price": 45.53,
+      "change": 2.02
     },
     "wti": {
-      "price": 81.28,
-      "change": -0.38
+      "price": 82.04,
+      "change": 0.55
     },
     "usdkrw": {
-      "price": 1318.78,
-      "change": 0.22
+      "price": 1319.8,
+      "change": 0.3
     },
     "dxy": {
-      "price": 104.74,
-      "change": 0.1
+      "price": 104.83,
+      "change": 0.18
     },
     "usdjpy": {
-      "price": 160.44,
-      "change": -0.19
+      "price": 160.75,
+      "change": 0.01
     }
   },
   "history_20d": {
     "bonds": [
-      {
-        "date": "11-09",
-        "us10y": 4.86,
-        "us2y": 4.56,
-        "us30y": 5.26,
-        "spread": 30
-      },
       {
         "date": "11-10",
         "us10y": 4.98,
@@ -476,6 +469,13 @@
         "us2y": 4.79,
         "us30y": 5.37,
         "spread": 21
+      },
+      {
+        "date": "12-08",
+        "us10y": 5.0,
+        "us2y": 4.79,
+        "us30y": 5.35,
+        "spread": 21
       }
     ],
     "commodities": [
@@ -595,9 +595,9 @@
       },
       {
         "date": "12-08",
-        "copper": 5.63,
-        "gold": 3809.4,
-        "silver": 46.04
+        "copper": 5.58,
+        "gold": 3808.9,
+        "silver": 45.53
       }
     ],
     "fx": [
@@ -717,9 +717,9 @@
       },
       {
         "date": "12-08",
-        "usdkrw": 1318.78,
-        "dxy": 104.74,
-        "usdjpy": 160.44
+        "usdkrw": 1319.8,
+        "dxy": 104.83,
+        "usdjpy": 160.75
       }
     ],
     "oil": [
@@ -820,8 +820,8 @@
       },
       {
         "date": "12-08",
-        "wti": 81.28,
-        "change": -0.38
+        "wti": 82.04,
+        "change": 0.55
       }
     ]
   },
@@ -829,6 +829,11 @@
     "w1": {
       "title": "이번 주 (12/07 ~ 12/13)",
       "macro": [
+        {
+          "date": "12-08 2:30pm",
+          "event": "Treasury Sec Bessent Speaks",
+          "impact": "HIGH"
+        },
         {
           "date": "12-09 7:00pm",
           "event": "Federal Funds Rate",
@@ -848,35 +853,46 @@
           "date": "12-09 7:30pm",
           "event": "FOMC Press Conference",
           "impact": "CRITICAL"
-        },
-        {
-          "date": "12-10 1:30pm",
-          "event": "Core CPI m/m",
-          "impact": "CRITICAL"
         }
       ],
       "earnings": []
     }
   },
   "humanities": {
-    "history_date": "2026-12-08",
+    "history_date": "2026-12-09",
     "history": {
-      "era": "1076년 ~ 1455년 (1438년)",
-      "region": "세계",
-      "year": "1438년",
-      "title": "[1438년] [세계] 독일, 합스부르크 왕가의 지배 시작",
-      "summary": "1438년 - 독일, 합스부르크 왕가의 지배 시작",
+      "era": "395년 ~ 1071년 (834년)",
+      "region": "한국",
+      "year": "834년",
+      "title": "[834년] [한국] 신라, 백관의 복색 제도를 공포",
+      "summary": "834년 - 신라, 백관의 복색 제도를 공포",
       "bullets": [
-        "발생 연대: 1438년 (세계사)",
-        "독일, 합스부르크 왕가의 지배 시작",
+        "발생 연대: 834년 (한국사)",
+        "신라, 백관의 복색 제도를 공포",
         "당대 세력 균형 및 정치·경제적 제도 변화 반영"
       ],
-      "insight": "1438년의 글로벌 사건은 당시 지역 경제와 문명 교류의 네트워크 구조를 변화시킨 중요한 분기점입니다.",
-      "ref_title": "위키백과 세계사 연표: 1076년 ~ 1455년 (1438년)",
-      "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1076%EB%85%84_~_1455%EB%85%84:~:text=1438",
+      "insight": "834년 한국사의 전개는 한반도 내부 정세와 동아시아 대외 관계의 흐름을 결정지은 핵심 분기점입니다.",
+      "ref_title": "위키백과 세계사 연표: 395년 ~ 1071년 (834년)",
+      "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#395%EB%85%84_~_1071%EB%85%84:~:text=834",
       "d_day": "오늘"
     },
     "history_5d": [
+      {
+        "era": "395년 ~ 1071년 (834년)",
+        "region": "한국",
+        "year": "834년",
+        "title": "[834년] [한국] 신라, 백관의 복색 제도를 공포",
+        "summary": "834년 - 신라, 백관의 복색 제도를 공포",
+        "bullets": [
+          "발생 연대: 834년 (한국사)",
+          "신라, 백관의 복색 제도를 공포",
+          "당대 세력 균형 및 정치·경제적 제도 변화 반영"
+        ],
+        "insight": "834년 한국사의 전개는 한반도 내부 정세와 동아시아 대외 관계의 흐름을 결정지은 핵심 분기점입니다.",
+        "ref_title": "위키백과 세계사 연표: 395년 ~ 1071년 (834년)",
+        "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#395%EB%85%84_~_1071%EB%85%84:~:text=834",
+        "d_day": "오늘"
+      },
       {
         "era": "1076년 ~ 1455년 (1438년)",
         "region": "세계",
@@ -891,7 +907,7 @@
         "insight": "1438년의 글로벌 사건은 당시 지역 경제와 문명 교류의 네트워크 구조를 변화시킨 중요한 분기점입니다.",
         "ref_title": "위키백과 세계사 연표: 1076년 ~ 1455년 (1438년)",
         "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1076%EB%85%84_~_1455%EB%85%84:~:text=1438",
-        "d_day": "오늘"
+        "d_day": "D-1"
       },
       {
         "era": "1466년 ~ 1699년 (1610년)",
@@ -907,7 +923,7 @@
         "insight": "1610년 한국사의 전개는 한반도 내부 정세와 동아시아 대외 관계의 흐름을 결정지은 핵심 분기점입니다.",
         "ref_title": "위키백과 세계사 연표: 1466년 ~ 1699년 (1610년)",
         "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1466%EB%85%84_~_1699%EB%85%84:~:text=1610",
-        "d_day": "D-1"
+        "d_day": "D-2"
       },
       {
         "era": "1076년 ~ 1455년 (1127년)",
@@ -923,7 +939,7 @@
         "insight": "1127년의 글로벌 사건은 당시 지역 경제와 문명 교류의 네트워크 구조를 변화시킨 중요한 분기점입니다.",
         "ref_title": "위키백과 세계사 연표: 1076년 ~ 1455년 (1127년)",
         "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1076%EB%85%84_~_1455%EB%85%84:~:text=1127",
-        "d_day": "D-2"
+        "d_day": "D-3"
       },
       {
         "era": "1924년 ~ 1972년 (1930년)",
@@ -939,90 +955,140 @@
         "insight": "1930년 한국사의 전개는 한반도 내부 정세와 동아시아 대외 관계의 흐름을 결정지은 핵심 분기점입니다.",
         "ref_title": "위키백과 세계사 연표: 1924년 ~ 1972년 (1930년)",
         "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1924%EB%85%84_~_1972%EB%85%84:~:text=1930",
-        "d_day": "D-3"
-      },
-      {
-        "era": "1924년 ~ 1972년 (1930년)",
-        "region": "세계",
-        "year": "1930년",
-        "title": "[1930년] [세계] 인도, 비폭력·불복종 운동 전개",
-        "summary": "1930년 - 인도, 비폭력·불복종 운동 전개",
-        "bullets": [
-          "발생 연대: 1930년 (세계사)",
-          "인도, 비폭력·불복종 운동 전개",
-          "당대 세력 균형 및 정치·경제적 제도 변화 반영"
-        ],
-        "insight": "1930년의 글로벌 사건은 당시 지역 경제와 문명 교류의 네트워크 구조를 변화시킨 중요한 분기점입니다.",
-        "ref_title": "위키백과 세계사 연표: 1924년 ~ 1972년 (1930년)",
-        "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1924%EB%85%84_~_1972%EB%85%84:~:text=1930",
         "d_day": "D-4"
       }
     ],
     "polyglot": {
-      "theme": "일상생활: 수업",
-      "meaning": "나 오늘 수업 쨌어 (땡땡이쳤어).",
+      "theme": "언어 소통 (Q&A)",
+      "type": "기초",
+      "meaning": "Q: 영어 할 수 있나요? / A: 네, 조금 할 수 있어요.",
       "translations": {
         "en": {
           "code": "en-US",
           "name": "영어",
           "flag": "🇺🇸",
-          "text": "I cut class today.",
-          "roman": ""
+          "text": "Do you speak English? - Yes, I speak a little.",
+          "roman": "두 유 스픽 잉글리시? - 예스, 아이 스픽 어 리틀."
         },
         "ja": {
           "code": "ja-JP",
           "name": "일본어",
           "flag": "🇯🇵",
-          "text": "今日授業サボっちゃった。",
-          "roman": "Kyō jugyō sabocchatta."
+          "text": "英語を話せますか？ - はい、少し話せます。",
+          "roman": "에이고오 하나세마스 카? - 하이, 스코시 하나세마스."
         },
         "zh": {
           "code": "zh-CN",
           "name": "중국어",
           "flag": "🇨🇳",
-          "text": "我今天翘课了。",
-          "roman": "Wǒ jīntiān qiàokè le."
+          "text": "你会说英语吗？ - 是的，会说一点点。",
+          "roman": "니 후이 슈오 잉위 마? - 스더, 후이 슈오 이디엔디엔."
         },
         "fr": {
           "code": "fr-FR",
           "name": "프랑스어",
           "flag": "🇫🇷",
-          "text": "J'ai séché les cours aujourd'hui.",
-          "roman": ""
+          "text": "Parlez-vous anglais ? - Oui, je parle un peu.",
+          "roman": "파를레 부 앙글레? - 위, 즈 파를 앙 쁘."
         },
         "de": {
           "code": "de-DE",
           "name": "독일어",
           "flag": "🇩🇪",
-          "text": "Ich habe heute blaugemacht.",
-          "roman": ""
+          "text": "Sprechen Sie Englisch? - Ja, ein bisschen.",
+          "roman": "슈프레헨 지 엥글리쉬? - 야, 아인 비스헨."
         },
         "es": {
           "code": "es-ES",
           "name": "스페인어",
           "flag": "🇪🇸",
-          "text": "Hoy me salté la clase.",
-          "roman": ""
+          "text": "¿Hablas inglés? - Sí, hablo un poco.",
+          "roman": "아블라스 잉글레스? - 시, 아블로 운 뽀꼬."
         },
         "ar": {
           "code": "ar-SA",
           "name": "아랍어",
           "flag": "🇸🇦",
-          "text": "تهربت من حضور الحصة اليوم.",
-          "roman": "Taharrabtu min ḥuḍūri al-ḥiṣṣah al-yawm."
+          "text": "هل تتحدث الإنجليزية؟ - نعم، أتحدث قليلاً.",
+          "roman": "할 타타핫다술 인질리지야? - 나암, 아타핫다수 깔릴란."
         },
         "ru": {
           "code": "ru-RU",
           "name": "러시아어",
           "flag": "🇷🇺",
-          "text": "Я сегодня прогулял пару.",
-          "roman": "Ya segodnya progulyal paru."
+          "text": "Вы говорите по-английски? - Да, немного.",
+          "roman": "브이 가바리쩨 빠-앙글리스키? - 다, 니믄오가."
         }
       },
-      "pool_type": "일상",
+      "pool_type": "기초",
       "d_day": "오늘"
     },
     "polyglot_5d": [
+      {
+        "theme": "언어 소통 (Q&A)",
+        "type": "기초",
+        "meaning": "Q: 영어 할 수 있나요? / A: 네, 조금 할 수 있어요.",
+        "translations": {
+          "en": {
+            "code": "en-US",
+            "name": "영어",
+            "flag": "🇺🇸",
+            "text": "Do you speak English? - Yes, I speak a little.",
+            "roman": "두 유 스픽 잉글리시? - 예스, 아이 스픽 어 리틀."
+          },
+          "ja": {
+            "code": "ja-JP",
+            "name": "일본어",
+            "flag": "🇯🇵",
+            "text": "英語を話せますか？ - はい、少し話せます。",
+            "roman": "에이고오 하나세마스 카? - 하이, 스코시 하나세마스."
+          },
+          "zh": {
+            "code": "zh-CN",
+            "name": "중국어",
+            "flag": "🇨🇳",
+            "text": "你会说英语吗？ - 是的，会说一点点。",
+            "roman": "니 후이 슈오 잉위 마? - 스더, 후이 슈오 이디엔디엔."
+          },
+          "fr": {
+            "code": "fr-FR",
+            "name": "프랑스어",
+            "flag": "🇫🇷",
+            "text": "Parlez-vous anglais ? - Oui, je parle un peu.",
+            "roman": "파를레 부 앙글레? - 위, 즈 파를 앙 쁘."
+          },
+          "de": {
+            "code": "de-DE",
+            "name": "독일어",
+            "flag": "🇩🇪",
+            "text": "Sprechen Sie Englisch? - Ja, ein bisschen.",
+            "roman": "슈프레헨 지 엥글리쉬? - 야, 아인 비스헨."
+          },
+          "es": {
+            "code": "es-ES",
+            "name": "스페인어",
+            "flag": "🇪🇸",
+            "text": "¿Hablas inglés? - Sí, hablo un poco.",
+            "roman": "아블라스 잉글레스? - 시, 아블로 운 뽀꼬."
+          },
+          "ar": {
+            "code": "ar-SA",
+            "name": "아랍어",
+            "flag": "🇸🇦",
+            "text": "هل تتحدث الإنجليزية؟ - نعم، أتحدث قليلاً.",
+            "roman": "할 타타핫다술 인질리지야? - 나암, 아타핫다수 깔릴란."
+          },
+          "ru": {
+            "code": "ru-RU",
+            "name": "러시아어",
+            "flag": "🇷🇺",
+            "text": "Вы говорите по-английски? - Да, немного.",
+            "roman": "브이 가바리쩨 빠-앙글리스키? - 다, 니믄오가."
+          }
+        },
+        "pool_type": "기초",
+        "d_day": "오늘"
+      },
       {
         "theme": "일상생활: 수업",
         "meaning": "나 오늘 수업 쨌어 (땡땡이쳤어).",
@@ -1085,7 +1151,7 @@
           }
         },
         "pool_type": "일상",
-        "d_day": "오늘"
+        "d_day": "D-1"
       },
       {
         "theme": "안부 확인 (Q&A)",
@@ -1150,7 +1216,7 @@
           }
         },
         "pool_type": "기초",
-        "d_day": "D-1"
+        "d_day": "D-2"
       },
       {
         "theme": "일상생활: 수면",
@@ -1214,7 +1280,7 @@
           }
         },
         "pool_type": "일상",
-        "d_day": "D-2"
+        "d_day": "D-3"
       },
       {
         "theme": "소통 배려",
@@ -1279,84 +1345,20 @@
           }
         },
         "pool_type": "기초",
-        "d_day": "D-3"
-      },
-      {
-        "theme": "일상생활: 수면",
-        "meaning": "나 어제 꼬박 밤새웠어!",
-        "translations": {
-          "en": {
-            "code": "en-US",
-            "name": "영어",
-            "flag": "🇺🇸",
-            "text": "I stayed up all night!",
-            "roman": ""
-          },
-          "ja": {
-            "code": "ja-JP",
-            "name": "일본어",
-            "flag": "🇯🇵",
-            "text": "昨日は一睡もせず徹夜したよ！",
-            "roman": "Kinō wa issui mo sezu tetsuya shita yo!"
-          },
-          "zh": {
-            "code": "zh-CN",
-            "name": "중국어",
-            "flag": "🇨🇳",
-            "text": "我昨晚通宵熬了一整夜！",
-            "roman": "Wǒ zuówǎn tōngxiāo áo le yī zhěng yè!"
-          },
-          "fr": {
-            "code": "fr-FR",
-            "name": "프랑스어",
-            "flag": "🇫🇷",
-            "text": "J'ai passé une nuit blanche !",
-            "roman": ""
-          },
-          "de": {
-            "code": "de-DE",
-            "name": "독일어",
-            "flag": "🇩🇪",
-            "text": "Ich habe die ganze Nacht durchgemacht!",
-            "roman": ""
-          },
-          "es": {
-            "code": "es-ES",
-            "name": "스페인어",
-            "flag": "🇪🇸",
-            "text": "¡Me pasé toda la noche en vela!",
-            "roman": ""
-          },
-          "ar": {
-            "code": "ar-SA",
-            "name": "아랍어",
-            "flag": "🇸🇦",
-            "text": "سهرت الليل بطوله دون نوم!",
-            "roman": "Sahirtu al-layla bi-ṭūlihi dūna nawm!"
-          },
-          "ru": {
-            "code": "ru-RU",
-            "name": "러시아어",
-            "flag": "🇷🇺",
-            "text": "Я всю ночь не сомкнул глаз!",
-            "roman": "Ya vsyu noch' ne somknul glaz!"
-          }
-        },
-        "pool_type": "일상",
         "d_day": "D-4"
       }
     ],
     "philosophy": {
-      "thinker": "한비자 (韓非子)",
-      "era": "기원전 3세기 전국시대 중국",
-      "concept": "법(法)·술(術)·세(勢)의 통치공학",
-      "quote": "“호랑이가 개를 굴복시킬 수 있는 까닭은 날카로운 발톱과 이빨(권세)을 쥐고 있기 때문이다.”",
+      "thinker": "토머스 홉스 (Thomas Hobbes)",
+      "era": "17세기 영국 내란기",
+      "concept": "리바이어던(Leviathan)과 자연상태",
+      "quote": "“공통의 권력이 없는 곳에는 법도 없고, 법이 없는 곳에는 불의도 없다.”",
       "bullets": [
-        "인간의 도덕적 선의(善意)에 의존하는 정치를 경계하고 명문화된 법(法)과 엄격한 신상필벌 강조",
-        "신하들의 사익 추구를 간파하고 조직을 장악하는 군주의 인사 관리 기법(術)",
-        "직위와 제도에서 나오는 구조적 권력(勢)의 중요성 역설"
+        "강력한 중앙 권력이 부재할 때 사회는 '만인에 대한 만인의 투쟁' 상태로 전락",
+        "자기 보존의 본능을 지닌 개인들이 평화와 안보를 위해 권력을 국가(리바이어던)에 양도하는 사회계약설",
+        "주권의 통일성과 질서 유지가 자유보다 선행하는 최고의 정치적 가치임을 규정"
       ],
-      "application": "거대 기업 조직의 거버넌스 설계, 시스템적 내부 통제 구축, 독점적 플랫폼의 구조적 지배력 분석에 유효합니다."
+      "application": "세계 정부가 없는 무정부적(Anarchic) 국제 질서에서 각국이 군사력과 경제 안보를 자급화하려는 자조(Self-help) 메커니즘을 규명합니다."
     }
   },
   "trends": {
@@ -1415,135 +1417,135 @@
     "namu_rank": [
       {
         "rank": 1,
-        "title": "발언하는 이재명 대통령",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EB%B0%9C%EC%96%B8%ED%95%98%EB%8A%94%20%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9"
+        "title": "현대카드서도 개인정보 유출",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C%EC%84%9C%EB%8F%84%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C"
       },
       {
         "rank": 2,
-        "title": "법무부 촉법소년 13세 하향",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EB%B2%95%EB%AC%B4%EB%B6%80%20%EC%B4%89%EB%B2%95%EC%86%8C%EB%85%84%2013%EC%84%B8%20%ED%95%98%ED%96%A5"
+        "title": "조희대 탄핵처리 초읽기",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%B2%98%EB%A6%AC%20%EC%B4%88%EC%9D%BD%EA%B8%B0"
       },
       {
         "rank": 3,
-        "title": "선관위 특검 압수수색",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%84%A0%EA%B4%80%EC%9C%84%20%ED%8A%B9%EA%B2%80%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89"
+        "title": "국세청 합격 취소",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B5%AD%EC%84%B8%EC%B2%AD%20%ED%95%A9%EA%B2%A9%20%EC%B7%A8%EC%86%8C"
       },
       {
         "rank": 4,
-        "title": "KDI AI 인프라 경기 확장",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=KDI%20AI%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EA%B2%BD%EA%B8%B0%20%ED%99%95%EC%9E%A5"
+        "title": "로키",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EB%A1%9C%ED%82%A4"
       },
       {
         "rank": 5,
-        "title": "삼성 전병우 4년 계약",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%82%BC%EC%84%B1%20%EC%A0%84%EB%B3%91%EC%9A%B0%204%EB%85%84%20%EA%B3%84%EC%95%BD"
+        "title": "교육감협의회 재정 개편 기자회견",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B5%90%EC%9C%A1%EA%B0%90%ED%98%91%EC%9D%98%ED%9A%8C%20%EC%9E%AC%EC%A0%95%20%EA%B0%9C%ED%8E%B8%20%EA%B8%B0%EC%9E%90%ED%9A%8C%EA%B2%AC"
       },
       {
         "rank": 6,
-        "title": "총수일가 미등기임원 30%",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%B4%9D%EC%88%98%EC%9D%BC%EA%B0%80%20%EB%AF%B8%EB%93%B1%EA%B8%B0%EC%9E%84%EC%9B%90%2030%25"
+        "title": "구자욱 팬에게 사죄",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B5%AC%EC%9E%90%EC%9A%B1%20%ED%8C%AC%EC%97%90%EA%B2%8C%20%EC%82%AC%EC%A3%84"
       },
       {
         "rank": 7,
-        "title": "트럼프 셧다운 미군 이동",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%85%A7%EB%8B%A4%EC%9A%B4%20%EB%AF%B8%EA%B5%B0%20%EC%9D%B4%EB%8F%99"
+        "title": "김민재",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B9%80%EB%AF%BC%EC%9E%AC"
       },
       {
         "rank": 8,
-        "title": "정가네 박해준 옷 맞지 않아",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%A0%95%EA%B0%80%EB%84%A4%20%EB%B0%95%ED%95%B4%EC%A4%80%20%EC%98%B7%20%EB%A7%9E%EC%A7%80%20%EC%95%8A%EC%95%84"
+        "title": "촉법소년 연령 하향",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%B4%89%EB%B2%95%EC%86%8C%EB%85%84%20%EC%97%B0%EB%A0%B9%20%ED%95%98%ED%96%A5"
       },
       {
         "rank": 9,
-        "title": "ELS 손실 설명 가이드라인",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=ELS%20%EC%86%90%EC%8B%A4%20%EC%84%A4%EB%AA%85%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8"
+        "title": "전주권 광역교통계획",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%A0%84%EC%A3%BC%EA%B6%8C%20%EA%B4%91%EC%97%AD%EA%B5%90%ED%86%B5%EA%B3%84%ED%9A%8D"
       },
       {
         "rank": 10,
-        "title": "코스피 급락 출발",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B8%89%EB%9D%BD%20%EC%B6%9C%EB%B0%9C"
+        "title": "스토킹 피해자와 동료 죽이려 했다",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%8A%A4%ED%86%A0%ED%82%B9%20%ED%94%BC%ED%95%B4%EC%9E%90%EC%99%80%20%EB%8F%99%EB%A3%8C%20%EC%A3%BD%EC%9D%B4%EB%A0%A4%20%ED%96%88%EB%8B%A4"
       }
     ],
     "youtube_popular": [
       {
         "rank": 1,
-        "title": "Love is Blind (Feat. Jung Kook of BTS)",
-        "channel": "CODE KUNST - Topic",
-        "views": "796만회",
-        "thumb": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=12s3TIigzeI"
+        "title": "Deep White",
+        "channel": "Jin Young - Topic",
+        "views": "3만회",
+        "thumb": "https://i.ytimg.com/vi/-phHkuvt2N4/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=-phHkuvt2N4"
       },
       {
         "rank": 2,
         "title": "와.. 이건 진짜 소름 돋았습니다... ≪어벤져스: 둠스데이≫ 새로운 예고편 클립 분석 & 떡밥 총정리",
         "channel": "무비띵크_Movie Think",
-        "views": "151만회",
+        "views": "158만회",
         "thumb": "https://i.ytimg.com/vi/Tu6vheGR9e4/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=Tu6vheGR9e4"
       },
       {
         "rank": 3,
-        "title": "셰프의 킥",
-        "channel": "PAKA",
-        "views": "46만회",
-        "thumb": "https://i.ytimg.com/vi/0xR88ZNrquU/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=0xR88ZNrquU"
+        "title": "미드가 페이커에서 김민교가 된 톰 감독님｜SLL EP.01",
+        "channel": "튜브김민교",
+        "views": "36만회",
+        "thumb": "https://i.ytimg.com/vi/VKgM3TR0bds/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=VKgM3TR0bds"
       },
       {
         "rank": 4,
-        "title": "유령열차 (Ghost Train) / 하츠네 미쿠・카사네 테토",
-        "channel": "TRAP CHICK 트랩칙",
-        "views": "216만회",
-        "thumb": "https://i.ytimg.com/vi/Vt-iCfowxfI/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=Vt-iCfowxfI"
+        "title": "Love is Blind (Feat. Jung Kook of BTS)",
+        "channel": "CODE KUNST - Topic",
+        "views": "844만회",
+        "thumb": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=12s3TIigzeI"
       },
       {
         "rank": 5,
         "title": "[스파이더맨: 비욘드 더 유니버스] 티저 예고편",
         "channel": "소니픽쳐스코리아",
-        "views": "42만회",
+        "views": "65만회",
         "thumb": "https://i.ytimg.com/vi/ZW6yxa1uVLw/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=ZW6yxa1uVLw"
       },
       {
         "rank": 6,
-        "title": "사람 미치게 만드는 게임 찾았습니다...≪카드깡 시뮬레이터≫ 도파민 미쳤다!!!",
-        "channel": "혜안",
+        "title": "\"너 게임 그렇게 하지마\", 게임 중 나온 너구리와 리퍼의 찐텐 싸움..!  | 2026 SLL WINTER EP.04",
+        "channel": "스맵",
         "views": "51만회",
-        "thumb": "https://i.ytimg.com/vi/AJs3ltp9fe0/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=AJs3ltp9fe0"
+        "thumb": "https://i.ytimg.com/vi/3taTw8pegck/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=3taTw8pegck"
       },
       {
         "rank": 7,
-        "title": "I See You",
-        "channel": "PATEKO - Topic",
-        "views": "7만회",
-        "thumb": "https://i.ytimg.com/vi/MHrfdsWllwA/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=MHrfdsWllwA"
+        "title": "I'm Not Needed",
+        "channel": "TAEKWOO - Topic",
+        "views": "3만회",
+        "thumb": "https://i.ytimg.com/vi/jogPRI91no4/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=jogPRI91no4"
       },
       {
         "rank": 8,
-        "title": "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel",
-        "channel": "MovieGasm‍․com",
-        "views": "389만회",
-        "thumb": "https://i.ytimg.com/vi/ULq_c8vdXSs/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=ULq_c8vdXSs"
+        "title": "Avengers: Doomsday | In Theaters December 18",
+        "channel": "Marvel Entertainment",
+        "views": "396만회",
+        "thumb": "https://i.ytimg.com/vi/iUmHyeNfcXo/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=iUmHyeNfcXo"
       },
       {
         "rank": 9,
-        "title": "이틀만에 터진 입장 차이, \"틀린 게 아니라 다른 거야\"  | 2026 SLL WINTER EP.03",
-        "channel": "스맵",
-        "views": "33만회",
-        "thumb": "https://i.ytimg.com/vi/XomOkawicX0/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=XomOkawicX0"
+        "title": "셰프의 킥",
+        "channel": "PAKA",
+        "views": "54만회",
+        "thumb": "https://i.ytimg.com/vi/0xR88ZNrquU/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=0xR88ZNrquU"
       },
       {
         "rank": 10,
-        "title": "One Love Heals Another",
-        "channel": "Jung Yi Han - Topic",
-        "views": "25만회",
-        "thumb": "https://i.ytimg.com/vi/3ojUPaBrsOI/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=3ojUPaBrsOI"
+        "title": "FOREVER FOR RIVER (BLUE HOUR)",
+        "channel": "KIMMUSEUM - Topic",
+        "views": "12만회",
+        "thumb": "https://i.ytimg.com/vi/YtJZUTNCie0/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=YtJZUTNCie0"
       }
     ]
   }
