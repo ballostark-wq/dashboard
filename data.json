@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-09 10:33:22",
+  "updated_at": "2026-12-09 23:00:12",
   "us2y": {
     "value": 4.83,
     "change": 0.04
   },
   "us5y": {
-    "value": 4.85,
-    "change": 0.01
+    "value": 4.81,
+    "change": -0.04
   },
   "us10y": {
-    "value": 5.0,
-    "change": 0.0
+    "value": 4.97,
+    "change": -0.03
   },
   "us30y": {
-    "value": 5.37,
-    "change": 0.0
+    "value": 5.35,
+    "change": -0.02
   },
   "spread": {
-    "value": 17,
+    "value": 14,
     "status": "정상화 (우상향)"
   },
   "vix": {
-    "value": 21.83,
-    "change": -6.15
+    "value": 21.84,
+    "change": 0.05
   },
   "tech_news": [
     {
@@ -91,9 +91,14 @@
     ],
     "global": [
       {
+        "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+        "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+        "date": "12-09 12:26"
+      },
+      {
         "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
         "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-        "date": "12-08 23:41"
+        "date": "12-09 02:19"
       },
       {
         "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
@@ -109,65 +114,60 @@
         "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
         "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
         "date": "12-08 17:01"
-      },
-      {
-        "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-        "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-        "date": "12-07 00:52"
       }
     ],
     "tech": [
       {
-        "title": "[디일렉] 인피니언, 중대형 전기 상용차용 전력 모듈 출시",
-        "link": "https://www.thelec.kr/news/articleView.html?idxno=66546",
-        "date": "12-09 09:34"
+        "title": "[디일렉] 한화에어로, 우주 수송 서비스 역량 강화",
+        "link": "https://www.thelec.kr/news/articleView.html?idxno=66625",
+        "date": "12-09 22:10"
       },
       {
-        "title": "[디일렉] 이주형 삼성디스플레이 부사장, 은탑산업훈장 수상",
-        "link": "https://www.thelec.kr/news/articleView.html?idxno=66564",
-        "date": "12-09 09:34"
+        "title": "[디일렉] AP위성, 210억 규모 달 착륙선 탑재 컴퓨터 개발 수주",
+        "link": "https://www.thelec.kr/news/articleView.html?idxno=66626",
+        "date": "12-09 22:10"
       },
       {
-        "title": "[디일렉] LGD, 차량용 슬라이더블 OLED로 국무총리상",
-        "link": "https://www.thelec.kr/news/articleView.html?idxno=66568",
-        "date": "12-09 09:33"
+        "title": "[디일렉] 엔켐, 유동성 위기에 회생절차 신청",
+        "link": "https://www.thelec.kr/news/articleView.html?idxno=66620",
+        "date": "12-09 20:38"
       },
       {
-        "title": "[전자신문] 티빙, KBO 중계 3년…이용자 42%·이용시간 50%↑",
-        "link": "https://www.etnews.com/20261209000143",
-        "date": "12-09 10:30"
+        "title": "[전자신문] “몸무게 1톤, 길이는 4.8m”… 초대형 백상아리 '매그너스' 美 해안가서 확인",
+        "link": "https://www.etnews.com/20261209000343",
+        "date": "12-09 22:30"
       },
       {
-        "title": "[전자신문] 광주대 앵커사업단 GU온유센터, '사랑의 김치' 150박스 전달",
-        "link": "https://www.etnews.com/20261209000142",
-        "date": "12-09 10:29"
+        "title": "[전자신문] LG엔솔, 글로벌 생산시설 15곳 모두 재가동…사이버 공격 사흘여 만",
+        "link": "https://www.etnews.com/20261209000535",
+        "date": "12-09 22:22"
       }
     ],
     "domestic": [
       {
-        "title": "서울채권시장 \"내년도 발행 비중 반영해 당분간 커브 스팁 전망\"",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448715",
-        "date": "12-09 10:28"
+        "title": "IRS 금리 불 플래트닝…外人 매수세 유입",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448820",
+        "date": "12-09 18:58"
       },
       {
-        "title": "FOMC 이틀 뒤 美 예산시한…셧다운, 달러-원에 변수 될까",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448710",
-        "date": "12-09 10:25"
+        "title": "[채권-마감] 제한된 거래량 속 주가 주시…국고 10년 6.7bp↓",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448819",
+        "date": "12-09 18:55"
       },
       {
-        "title": "ING \"FOMC 핵심은 어쩌면 마지막일 수 있는 점도표\"",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448705",
-        "date": "12-09 10:16"
+        "title": "[외환-마감] FOMC 보고 가자…1,310원 후반대 제자리걸음",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448818",
+        "date": "12-09 18:29"
       },
       {
-        "title": "\"연준 금리 인상에도 美 채권 랠리 가능성…5% 수익률 매력적\"",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448703",
-        "date": "12-09 10:01"
+        "title": "FX스와프, 지준일에도 연말 장세에 대부분 구간 하락",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448814",
+        "date": "12-09 17:45"
       },
       {
-        "title": "NDF, 1,317.50/ 1,317.90원…1.40원↓",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448691",
-        "date": "12-09 09:33"
+        "title": "노무라, BOE 금리 인상 전망 1회→3회로 수정…최종금리 4.75%",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448799",
+        "date": "12-09 16:11"
       }
     ]
   },
@@ -184,22 +184,22 @@
   },
   "macro_reviews": {
     "bonds": {
-      "badge": "스프레드 +17 bp",
-      "title": "미국채 10년물 5.0%선 공방과 정상화",
+      "badge": "스프레드 +14 bp",
+      "title": "미국채 10년물 4.97%선 공방과 정상화",
       "metrics": [
         {
           "id": "spread",
           "name": "10Y-2Y차",
-          "val": "+17 bp",
+          "val": "+14 bp",
           "chg": "정상화 (우상향)",
           "up": true
         },
         {
           "id": "us10y",
           "name": "10년물",
-          "val": "5.00%",
-          "chg": "+0.00%",
-          "up": true
+          "val": "4.97%",
+          "chg": "-0.03%",
+          "up": false
         },
         {
           "id": "us2y",
@@ -211,95 +211,95 @@
         {
           "id": "us30y",
           "name": "30년물",
-          "val": "5.37%",
-          "chg": "+0.00%",
-          "up": true
+          "val": "5.35%",
+          "chg": "-0.02%",
+          "up": false
         }
       ],
       "bullets": [
-        "10년물 5.0%와 2년물 4.83% 형성으로 스프레드 +17 bp 유지",
-        "초장기 30년물 5.37%선 안착 속 재정 적자 발행에 따른 기간 프리미엄"
+        "10년물 4.97%와 2년물 4.83% 형성으로 스프레드 +14 bp 유지",
+        "초장기 30년물 5.35%선 안착 속 재정 적자 발행에 따른 기간 프리미엄"
       ],
-      "detail": "10Y-2Y 스프레드가 +17 bp로 정상 우상향 흐름을 나타내며 침체 우려가 완화되고 있습니다."
+      "detail": "10Y-2Y 스프레드가 +14 bp로 정상 우상향 흐름을 나타내며 침체 우려가 완화되고 있습니다."
     },
     "commodities": {
-      "badge": "구리 $5.56",
-      "title": "닥터 코퍼 $5.56선 및 귀금속 헤지 수요",
+      "badge": "구리 $5.65",
+      "title": "닥터 코퍼 $5.65선 및 귀금속 헤지 수요",
       "metrics": [
         {
           "id": "copper",
           "name": "구리(동)",
-          "val": "$5.56",
-          "chg": "+1.65%",
+          "val": "$5.65",
+          "chg": "+2.73%",
           "up": true
         },
         {
           "id": "gold",
           "name": "금(Gold)",
-          "val": "$3,783.2",
-          "chg": "-0.04%",
-          "up": false
+          "val": "$3,807.1",
+          "chg": "+0.26%",
+          "up": true
         },
         {
           "id": "silver",
           "name": "은(Silver)",
-          "val": "$44.76",
-          "chg": "+0.29%",
+          "val": "$45.90",
+          "chg": "+2.18%",
           "up": true
         }
       ],
       "bullets": [
-        "구리 $5.56/lb (+1.65%) - AI 전력망 설비 수요 반영",
-        "금 $3,783/oz, 은 $44.76/oz - 통화가치 헤지"
+        "구리 $5.65/lb (+2.73%) - AI 전력망 설비 수요 반영",
+        "금 $3,807/oz, 은 $45.90/oz - 통화가치 헤지"
       ],
       "detail": "구리 가격의 지지력은 실물 인프라 설비투자 사이클을 대변합니다."
     },
     "fx": {
-      "badge": "원/달러 1,319원 | 엔/달러 ¥160.9",
-      "title": "원/달러 1,319.4원선과 엔/달러 ¥160.9",
+      "badge": "원/달러 1,320원 | 엔/달러 ¥161.2",
+      "title": "원/달러 1,319.7원선과 엔/달러 ¥161.2",
       "metrics": [
         {
           "id": "usdkrw",
           "name": "원/달러",
-          "val": "1,319.4원",
-          "chg": "+0.59%",
+          "val": "1,319.7원",
+          "chg": "+0.61%",
           "up": true
         },
         {
           "id": "dxy",
           "name": "달러인덱스",
-          "val": "104.75pt",
-          "chg": "+0.01%",
-          "up": true
+          "val": "104.58pt",
+          "chg": "-0.15%",
+          "up": false
         },
         {
           "id": "usdjpy",
           "name": "엔/달러",
-          "val": "¥160.89",
-          "chg": "+0.35%",
+          "val": "¥161.24",
+          "chg": "+0.57%",
           "up": true
         }
       ],
       "bullets": [
-        "달러 인덱스 104.75pt - 미국 성장 우위 지속",
-        "엔/달러 160.89엔 - 엔 캐리 트레이드 청산 리스크 모니터링"
+        "달러 인덱스 104.58pt - 미국 성장 우위 지속",
+        "엔/달러 161.24엔 - 엔 캐리 트레이드 청산 리스크 모니터링"
       ],
       "detail": "엔화 및 원화의 변동성은 글로벌 유동성 흐름과 외국인 수급의 핵심 잣대입니다."
     },
     "oil": {
-      "badge": "WTI $82.19",
-      "title": "WTI 배럴당 $82.19선 박스권 안정",
+      "badge": "WTI $82.91",
+      "title": "WTI 배럴당 $82.91선 박스권 안정",
       "metrics": [
         {
           "id": "wti",
           "name": "WTI 원유",
-          "val": "$82.19",
-          "chg": "+0.74%",
+          "val": "$82.91",
+          "chg": "+0.75%",
           "up": true
         }
       ],
       "bullets": [
-        "WTI 선물 $82.19/배럴 - 에너지 원가 압박 경감",
+        "WTI 선물 $82.91/배럴 - 에너지 원가 압박 경감",
         "유가 안정세로 헤드라인 인플레이션 자극 제한"
       ],
       "detail": "유가 안정은 제조업 마진을 방어해주는 핵심 요인입니다."
@@ -307,43 +307,36 @@
   },
   "indicators": {
     "copper": {
-      "price": 5.56,
-      "change": 1.65
+      "price": 5.65,
+      "change": 2.73
     },
     "gold": {
-      "price": 3783.2,
-      "change": -0.04
+      "price": 3807.1,
+      "change": 0.26
     },
     "silver": {
-      "price": 44.76,
-      "change": 0.29
+      "price": 45.9,
+      "change": 2.18
     },
     "wti": {
-      "price": 82.19,
-      "change": 0.74
+      "price": 82.91,
+      "change": 0.75
     },
     "usdkrw": {
-      "price": 1319.43,
-      "change": 0.59
+      "price": 1319.73,
+      "change": 0.61
     },
     "dxy": {
-      "price": 104.75,
-      "change": 0.01
+      "price": 104.58,
+      "change": -0.15
     },
     "usdjpy": {
-      "price": 160.89,
-      "change": 0.35
+      "price": 161.24,
+      "change": 0.57
     }
   },
   "history_20d": {
     "bonds": [
-      {
-        "date": "11-10",
-        "us10y": 4.98,
-        "us2y": 4.73,
-        "us30y": 5.35,
-        "spread": 25
-      },
       {
         "date": "11-11",
         "us10y": 5.0,
@@ -476,15 +469,16 @@
         "us2y": 4.83,
         "us30y": 5.37,
         "spread": 17
+      },
+      {
+        "date": "12-09",
+        "us10y": 4.97,
+        "us2y": 4.83,
+        "us30y": 5.35,
+        "spread": 14
       }
     ],
     "commodities": [
-      {
-        "date": "11-10",
-        "copper": 6.22,
-        "gold": 4030.2,
-        "silver": 51.1
-      },
       {
         "date": "11-11",
         "copper": 6.27,
@@ -594,10 +588,16 @@
         "silver": 44.63
       },
       {
+        "date": "12-08",
+        "copper": 5.5,
+        "gold": 3797.1,
+        "silver": 44.92
+      },
+      {
         "date": "12-09",
-        "copper": 5.56,
-        "gold": 3783.2,
-        "silver": 44.76
+        "copper": 5.65,
+        "gold": 3807.1,
+        "silver": 45.9
       }
     ],
     "fx": [
@@ -717,21 +717,16 @@
       },
       {
         "date": "12-09",
-        "usdkrw": 1319.43,
-        "dxy": 104.75,
-        "usdjpy": 160.89
+        "usdkrw": 1319.73,
+        "dxy": 104.58,
+        "usdjpy": 161.24
       }
     ],
     "oil": [
       {
-        "date": "11-10",
-        "wti": 86.04,
-        "change": 0.0
-      },
-      {
         "date": "11-11",
         "wti": 86.53,
-        "change": 0.57
+        "change": 0.0
       },
       {
         "date": "11-12",
@@ -819,9 +814,14 @@
         "change": -1.88
       },
       {
+        "date": "12-08",
+        "wti": 82.29,
+        "change": 0.86
+      },
+      {
         "date": "12-09",
-        "wti": 82.19,
-        "change": 0.74
+        "wti": 82.91,
+        "change": 0.75
       }
     ]
   },
@@ -1417,53 +1417,53 @@
     "namu_rank": [
       {
         "rank": 1,
-        "title": "삼성전자 모덱서스 19조 인수",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AA%A8%EB%8D%B1%EC%84%9C%EC%8A%A4%2019%EC%A1%B0%20%EC%9D%B8%EC%88%98"
+        "title": "조희대 탄핵 반대",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EB%B0%98%EB%8C%80"
       },
       {
         "rank": 2,
-        "title": "조희대 대법원장 출근",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%EC%B6%9C%EA%B7%BC"
+        "title": "정청래, 김민석 사과에 소도 웃다",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%A0%95%EC%B2%AD%EB%9E%98%2C%20%EA%B9%80%EB%AF%BC%EC%84%9D%20%EC%82%AC%EA%B3%BC%EC%97%90%20%EC%86%8C%EB%8F%84%20%EC%9B%83%EB%8B%A4"
       },
       {
         "rank": 3,
-        "title": "비상경제장관회의 이형일 부총리",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EB%B9%84%EC%83%81%EA%B2%BD%EC%A0%9C%EC%9E%A5%EA%B4%80%ED%9A%8C%EC%9D%98%20%EC%9D%B4%ED%98%95%EC%9D%BC%20%EB%B6%80%EC%B4%9D%EB%A6%AC"
+        "title": "北 동해상으로 발사",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%E5%8C%97%20%EB%8F%99%ED%95%B4%EC%83%81%EC%9C%BC%EB%A1%9C%20%EB%B0%9C%EC%82%AC"
       },
       {
         "rank": 4,
-        "title": "김민재 뮌헨, 프라하에 충격패",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B9%80%EB%AF%BC%EC%9E%AC%20%EB%AE%8C%ED%97%A8%2C%20%ED%94%84%EB%9D%BC%ED%95%98%EC%97%90%20%EC%B6%A9%EA%B2%A9%ED%8C%A8"
+        "title": "이스라엘 UTJ 연정 합류",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%9D%B4%EC%8A%A4%EB%9D%BC%EC%97%98%20UTJ%20%EC%97%B0%EC%A0%95%20%ED%95%A9%EB%A5%98"
       },
       {
         "rank": 5,
-        "title": "싼타페",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%8B%BC%ED%83%80%ED%8E%98"
+        "title": "아파트",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%95%84%ED%8C%8C%ED%8A%B8"
       },
       {
         "rank": 6,
-        "title": "촉법소년 연령 하향",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%B4%89%EB%B2%95%EC%86%8C%EB%85%84%20%EC%97%B0%EB%A0%B9%20%ED%95%98%ED%96%A5"
+        "title": "해킹",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%ED%95%B4%ED%82%B9"
       },
       {
         "rank": 7,
-        "title": "민지 배우 데뷔작 미정",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EB%AF%BC%EC%A7%80%20%EB%B0%B0%EC%9A%B0%20%EB%8D%B0%EB%B7%94%EC%9E%91%20%EB%AF%B8%EC%A0%95"
+        "title": "이규한",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%9D%B4%EA%B7%9C%ED%95%9C"
       },
       {
         "rank": 8,
-        "title": "국시원",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B5%AD%EC%8B%9C%EC%9B%90"
+        "title": "국가창업시대 전략",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B5%AD%EA%B0%80%EC%B0%BD%EC%97%85%EC%8B%9C%EB%8C%80%20%EC%A0%84%EB%9E%B5"
       },
       {
         "rank": 9,
-        "title": "NHN 페이코 해킹 주가 급락",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=NHN%20%ED%8E%98%EC%9D%B4%EC%BD%94%20%ED%95%B4%ED%82%B9%20%EC%A3%BC%EA%B0%80%20%EA%B8%89%EB%9D%BD"
+        "title": "이랜드 광주 무승부",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%9D%B4%EB%9E%9C%EB%93%9C%20%EA%B4%91%EC%A3%BC%20%EB%AC%B4%EC%8A%B9%EB%B6%80"
       },
       {
         "rank": 10,
-        "title": "3분기 명목 GDP 29.7%↑",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=3%EB%B6%84%EA%B8%B0%20%EB%AA%85%EB%AA%A9%20GDP%2029.7%25%E2%86%91"
+        "title": "남승민",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EB%82%A8%EC%8A%B9%EB%AF%BC"
       }
     ],
     "youtube_popular": [
@@ -1471,7 +1471,7 @@
         "rank": 1,
         "title": "Pastel",
         "channel": "LEE MU JIN - Topic",
-        "views": "7만회",
+        "views": "15만회",
         "thumb": "https://i.ytimg.com/vi/o_iqqiJFSyY/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=o_iqqiJFSyY"
       },
@@ -1479,7 +1479,7 @@
         "rank": 2,
         "title": "와.. 이건 진짜 소름 돋았습니다... ≪어벤져스: 둠스데이≫ 새로운 예고편 클립 분석 & 떡밥 총정리",
         "channel": "무비띵크_Movie Think",
-        "views": "160만회",
+        "views": "164만회",
         "thumb": "https://i.ytimg.com/vi/Tu6vheGR9e4/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=Tu6vheGR9e4"
       },
@@ -1487,63 +1487,63 @@
         "rank": 3,
         "title": "미드가 페이커에서 김민교가 된 톰 감독님｜SLL EP.01",
         "channel": "튜브김민교",
-        "views": "66만회",
+        "views": "92만회",
         "thumb": "https://i.ytimg.com/vi/VKgM3TR0bds/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=VKgM3TR0bds"
       },
       {
         "rank": 4,
-        "title": "Deep White",
-        "channel": "Jin Young - Topic",
-        "views": "4만회",
-        "thumb": "https://i.ytimg.com/vi/-phHkuvt2N4/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=-phHkuvt2N4"
+        "title": "현서 (HYUN SEO) - 사랑했잖아 (Feat. 장예찬 (YECHAN))",
+        "channel": "현서인데요",
+        "views": "10만회",
+        "thumb": "https://i.ytimg.com/vi/kW6aIIJI5O0/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=kW6aIIJI5O0"
       },
       {
         "rank": 5,
-        "title": "[스파이더맨: 비욘드 더 유니버스] 티저 예고편",
-        "channel": "소니픽쳐스코리아",
-        "views": "71만회",
-        "thumb": "https://i.ytimg.com/vi/ZW6yxa1uVLw/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=ZW6yxa1uVLw"
-      },
-      {
-        "rank": 6,
-        "title": "\"너 게임 그렇게 하지마\", 게임 중 나온 너구리와 리퍼의 찐텐 싸움..!  | 2026 SLL WINTER EP.04",
-        "channel": "스맵",
-        "views": "66만회",
-        "thumb": "https://i.ytimg.com/vi/3taTw8pegck/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=3taTw8pegck"
-      },
-      {
-        "rank": 7,
-        "title": "Love is Blind (Feat. Jung Kook of BTS)",
-        "channel": "CODE KUNST - Topic",
-        "views": "889만회",
-        "thumb": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=12s3TIigzeI"
-      },
-      {
-        "rank": 8,
         "title": "[고질라 X 콩: 슈퍼노바] 1차 예고편",
         "channel": "Warner Bros. Korea",
-        "views": "22만회",
+        "views": "58만회",
         "thumb": "https://i.ytimg.com/vi/dqxmkJU2FA8/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=dqxmkJU2FA8"
       },
       {
-        "rank": 9,
+        "rank": 6,
         "title": "리뷰 1000개 중 999개가 극찬?????≪혼자 당근 17000개 뽑는 게임≫",
         "channel": "혜안",
-        "views": "52만회",
+        "views": "79만회",
         "thumb": "https://i.ytimg.com/vi/wF3ujtushFM/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=wF3ujtushFM"
+      },
+      {
+        "rank": 7,
+        "title": "Deep White",
+        "channel": "Jin Young - Topic",
+        "views": "5만회",
+        "thumb": "https://i.ytimg.com/vi/-phHkuvt2N4/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=-phHkuvt2N4"
+      },
+      {
+        "rank": 8,
+        "title": "[스파이더맨: 비욘드 더 유니버스] 티저 예고편",
+        "channel": "소니픽쳐스코리아",
+        "views": "78만회",
+        "thumb": "https://i.ytimg.com/vi/ZW6yxa1uVLw/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=ZW6yxa1uVLw"
+      },
+      {
+        "rank": 9,
+        "title": "찐텐 싸움 후.. 확 달라진 경기력, \"싸워야 강해지는 팀\"  | 2026 SLL WINTER EP.05",
+        "channel": "스맵",
+        "views": "45만회",
+        "thumb": "https://i.ytimg.com/vi/9cFAjZBQCT8/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=9cFAjZBQCT8"
       },
       {
         "rank": 10,
         "title": "FOREVER FOR RIVER (BLUE HOUR)",
         "channel": "KIMMUSEUM - Topic",
-        "views": "13만회",
+        "views": "15만회",
         "thumb": "https://i.ytimg.com/vi/YtJZUTNCie0/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=YtJZUTNCie0"
       }
