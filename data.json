@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-09 23:00:12",
+  "updated_at": "2026-12-10 13:58:38",
   "us2y": {
-    "value": 4.83,
-    "change": 0.04
+    "value": 4.78,
+    "change": -0.05
   },
   "us5y": {
-    "value": 4.81,
-    "change": -0.04
+    "value": 4.78,
+    "change": -0.07
   },
   "us10y": {
-    "value": 4.97,
-    "change": -0.03
+    "value": 4.94,
+    "change": -0.06
   },
   "us30y": {
-    "value": 5.35,
-    "change": -0.02
+    "value": 5.31,
+    "change": -0.06
   },
   "spread": {
-    "value": 14,
+    "value": 16,
     "status": "정상화 (우상향)"
   },
   "vix": {
-    "value": 21.84,
-    "change": 0.05
+    "value": 20.73,
+    "change": -5.04
   },
   "tech_news": [
     {
@@ -91,9 +91,19 @@
     ],
     "global": [
       {
+        "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+        "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+        "date": "12-09 22:10"
+      },
+      {
+        "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+        "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+        "date": "12-09 22:31"
+      },
+      {
         "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
         "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-        "date": "12-09 12:26"
+        "date": "12-09 14:35"
       },
       {
         "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
@@ -104,70 +114,60 @@
         "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
         "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
         "date": "12-08 16:48"
-      },
-      {
-        "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-        "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-        "date": "12-07 20:42"
-      },
-      {
-        "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-        "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-        "date": "12-08 17:01"
       }
     ],
     "tech": [
       {
-        "title": "[디일렉] 한화에어로, 우주 수송 서비스 역량 강화",
-        "link": "https://www.thelec.kr/news/articleView.html?idxno=66625",
-        "date": "12-09 22:10"
+        "title": "[디일렉] 코닝정밀소재, 최종순 전무 승진",
+        "link": "https://www.thelec.kr/news/articleView.html?idxno=66652",
+        "date": "12-10 13:57"
       },
       {
-        "title": "[디일렉] AP위성, 210억 규모 달 착륙선 탑재 컴퓨터 개발 수주",
-        "link": "https://www.thelec.kr/news/articleView.html?idxno=66626",
-        "date": "12-09 22:10"
+        "title": "[디일렉] 에이직랜드, 디노티시아와 1650만달러 AI 반도체 개발 계약",
+        "link": "https://www.thelec.kr/news/articleView.html?idxno=66651",
+        "date": "12-10 13:57"
       },
       {
-        "title": "[디일렉] 엔켐, 유동성 위기에 회생절차 신청",
-        "link": "https://www.thelec.kr/news/articleView.html?idxno=66620",
-        "date": "12-09 20:38"
+        "title": "[디일렉] 로옴, 엣지 AI 평가용 'Solist-AI' 스타터 키트 출시",
+        "link": "https://www.thelec.kr/news/articleView.html?idxno=66650",
+        "date": "12-10 13:56"
       },
       {
-        "title": "[전자신문] “몸무게 1톤, 길이는 4.8m”… 초대형 백상아리 '매그너스' 美 해안가서 확인",
-        "link": "https://www.etnews.com/20261209000343",
-        "date": "12-09 22:30"
+        "title": "[전자신문] 성균관대·캘리포니아공대(Caltech) 공동연구팀, 붙이기만 하면 식품 품질 분석하는 '스마트 패치' 개발",
+        "link": "https://www.etnews.com/20261210000276",
+        "date": "12-10 13:32"
       },
       {
-        "title": "[전자신문] LG엔솔, 글로벌 생산시설 15곳 모두 재가동…사이버 공격 사흘여 만",
-        "link": "https://www.etnews.com/20261209000535",
-        "date": "12-09 22:22"
+        "title": "[전자신문] 볼트크리에이션, 글로벌 기업과 고해상도 FMM 독점계약…사업화 본격화",
+        "link": "https://www.etnews.com/20261210000275",
+        "date": "12-10 13:28"
       }
     ],
     "domestic": [
       {
-        "title": "IRS 금리 불 플래트닝…外人 매수세 유입",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448820",
-        "date": "12-09 18:58"
+        "title": "짐 크레이머 \"연준 인상, 단기 고통 감수할 가치 있어\"",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448974",
+        "date": "12-10 13:21"
       },
       {
-        "title": "[채권-마감] 제한된 거래량 속 주가 주시…국고 10년 6.7bp↓",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448819",
-        "date": "12-09 18:55"
+        "title": "한은, 외화예금 초과지준 이자 지급 6개월 연장…내년 6월 종료",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448972",
+        "date": "12-10 13:10"
       },
       {
-        "title": "[외환-마감] FOMC 보고 가자…1,310원 후반대 제자리걸음",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448818",
-        "date": "12-09 18:29"
+        "title": "상승폭 축소한 코스피·본격적인 롤오버 장세…국고 3년 1.7bp↑",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448971",
+        "date": "12-10 13:10"
       },
       {
-        "title": "FX스와프, 지준일에도 연말 장세에 대부분 구간 하락",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448814",
-        "date": "12-09 17:45"
+        "title": "[외환] 1,310원대 중반서 저가 매수에 반등…당국 경계도",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448969",
+        "date": "12-10 13:07"
       },
       {
-        "title": "노무라, BOE 금리 인상 전망 1회→3회로 수정…최종금리 4.75%",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448799",
-        "date": "12-09 16:11"
+        "title": "[표] 은행간 단기금리 기준-코리보(10일)",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448967",
+        "date": "12-10 13:00"
       }
     ]
   },
@@ -184,122 +184,122 @@
   },
   "macro_reviews": {
     "bonds": {
-      "badge": "스프레드 +14 bp",
-      "title": "미국채 10년물 4.97%선 공방과 정상화",
+      "badge": "스프레드 +16 bp",
+      "title": "미국채 10년물 4.94%선 공방과 정상화",
       "metrics": [
         {
           "id": "spread",
           "name": "10Y-2Y차",
-          "val": "+14 bp",
+          "val": "+16 bp",
           "chg": "정상화 (우상향)",
           "up": true
         },
         {
           "id": "us10y",
           "name": "10년물",
-          "val": "4.97%",
-          "chg": "-0.03%",
+          "val": "4.94%",
+          "chg": "-0.06%",
           "up": false
         },
         {
           "id": "us2y",
           "name": "2년물",
-          "val": "4.83%",
-          "chg": "+0.04%",
-          "up": true
+          "val": "4.78%",
+          "chg": "-0.05%",
+          "up": false
         },
         {
           "id": "us30y",
           "name": "30년물",
-          "val": "5.35%",
-          "chg": "-0.02%",
+          "val": "5.31%",
+          "chg": "-0.06%",
           "up": false
         }
       ],
       "bullets": [
-        "10년물 4.97%와 2년물 4.83% 형성으로 스프레드 +14 bp 유지",
-        "초장기 30년물 5.35%선 안착 속 재정 적자 발행에 따른 기간 프리미엄"
+        "10년물 4.94%와 2년물 4.78% 형성으로 스프레드 +16 bp 유지",
+        "초장기 30년물 5.31%선 안착 속 재정 적자 발행에 따른 기간 프리미엄"
       ],
-      "detail": "10Y-2Y 스프레드가 +14 bp로 정상 우상향 흐름을 나타내며 침체 우려가 완화되고 있습니다."
+      "detail": "10Y-2Y 스프레드가 +16 bp로 정상 우상향 흐름을 나타내며 침체 우려가 완화되고 있습니다."
     },
     "commodities": {
-      "badge": "구리 $5.65",
-      "title": "닥터 코퍼 $5.65선 및 귀금속 헤지 수요",
+      "badge": "구리 $5.63",
+      "title": "닥터 코퍼 $5.63선 및 귀금속 헤지 수요",
       "metrics": [
         {
           "id": "copper",
           "name": "구리(동)",
-          "val": "$5.65",
-          "chg": "+2.73%",
+          "val": "$5.63",
+          "chg": "+0.90%",
           "up": true
         },
         {
           "id": "gold",
           "name": "금(Gold)",
-          "val": "$3,807.1",
-          "chg": "+0.26%",
+          "val": "$3,820.3",
+          "chg": "+0.49%",
           "up": true
         },
         {
           "id": "silver",
           "name": "은(Silver)",
-          "val": "$45.90",
-          "chg": "+2.18%",
+          "val": "$45.98",
+          "chg": "+1.12%",
           "up": true
         }
       ],
       "bullets": [
-        "구리 $5.65/lb (+2.73%) - AI 전력망 설비 수요 반영",
-        "금 $3,807/oz, 은 $45.90/oz - 통화가치 헤지"
+        "구리 $5.63/lb (+0.90%) - AI 전력망 설비 수요 반영",
+        "금 $3,820/oz, 은 $45.98/oz - 통화가치 헤지"
       ],
       "detail": "구리 가격의 지지력은 실물 인프라 설비투자 사이클을 대변합니다."
     },
     "fx": {
-      "badge": "원/달러 1,320원 | 엔/달러 ¥161.2",
-      "title": "원/달러 1,319.7원선과 엔/달러 ¥161.2",
+      "badge": "원/달러 1,319원 | 엔/달러 ¥161.1",
+      "title": "원/달러 1,319.4원선과 엔/달러 ¥161.1",
       "metrics": [
         {
           "id": "usdkrw",
           "name": "원/달러",
-          "val": "1,319.7원",
-          "chg": "+0.61%",
+          "val": "1,319.4원",
+          "chg": "+0.17%",
           "up": true
         },
         {
           "id": "dxy",
           "name": "달러인덱스",
-          "val": "104.58pt",
-          "chg": "-0.15%",
-          "up": false
+          "val": "104.69pt",
+          "chg": "+0.04%",
+          "up": true
         },
         {
           "id": "usdjpy",
           "name": "엔/달러",
-          "val": "¥161.24",
-          "chg": "+0.57%",
+          "val": "¥161.09",
+          "chg": "+0.22%",
           "up": true
         }
       ],
       "bullets": [
-        "달러 인덱스 104.58pt - 미국 성장 우위 지속",
-        "엔/달러 161.24엔 - 엔 캐리 트레이드 청산 리스크 모니터링"
+        "달러 인덱스 104.69pt - 미국 성장 우위 지속",
+        "엔/달러 161.09엔 - 엔 캐리 트레이드 청산 리스크 모니터링"
       ],
       "detail": "엔화 및 원화의 변동성은 글로벌 유동성 흐름과 외국인 수급의 핵심 잣대입니다."
     },
     "oil": {
-      "badge": "WTI $82.91",
-      "title": "WTI 배럴당 $82.91선 박스권 안정",
+      "badge": "WTI $82.11",
+      "title": "WTI 배럴당 $82.11선 박스권 안정",
       "metrics": [
         {
           "id": "wti",
           "name": "WTI 원유",
-          "val": "$82.91",
-          "chg": "+0.75%",
+          "val": "$82.11",
+          "chg": "+0.12%",
           "up": true
         }
       ],
       "bullets": [
-        "WTI 선물 $82.91/배럴 - 에너지 원가 압박 경감",
+        "WTI 선물 $82.11/배럴 - 에너지 원가 압박 경감",
         "유가 안정세로 헤드라인 인플레이션 자극 제한"
       ],
       "detail": "유가 안정은 제조업 마진을 방어해주는 핵심 요인입니다."
@@ -307,32 +307,32 @@
   },
   "indicators": {
     "copper": {
-      "price": 5.65,
-      "change": 2.73
+      "price": 5.63,
+      "change": 0.9
     },
     "gold": {
-      "price": 3807.1,
-      "change": 0.26
+      "price": 3820.3,
+      "change": 0.49
     },
     "silver": {
-      "price": 45.9,
-      "change": 2.18
+      "price": 45.98,
+      "change": 1.12
     },
     "wti": {
-      "price": 82.91,
-      "change": 0.75
+      "price": 82.11,
+      "change": 0.12
     },
     "usdkrw": {
-      "price": 1319.73,
-      "change": 0.61
+      "price": 1319.44,
+      "change": 0.17
     },
     "dxy": {
-      "price": 104.58,
-      "change": -0.15
+      "price": 104.69,
+      "change": 0.04
     },
     "usdjpy": {
-      "price": 161.24,
-      "change": 0.57
+      "price": 161.09,
+      "change": 0.22
     }
   },
   "history_20d": {
@@ -472,19 +472,13 @@
       },
       {
         "date": "12-09",
-        "us10y": 4.97,
-        "us2y": 4.83,
-        "us30y": 5.35,
-        "spread": 14
+        "us10y": 4.94,
+        "us2y": 4.78,
+        "us30y": 5.31,
+        "spread": 16
       }
     ],
     "commodities": [
-      {
-        "date": "11-11",
-        "copper": 6.27,
-        "gold": 4000.5,
-        "silver": 51.88
-      },
       {
         "date": "11-12",
         "copper": 6.18,
@@ -595,18 +589,18 @@
       },
       {
         "date": "12-09",
-        "copper": 5.65,
-        "gold": 3807.1,
-        "silver": 45.9
+        "copper": 5.58,
+        "gold": 3801.8,
+        "silver": 45.47
+      },
+      {
+        "date": "12-10",
+        "copper": 5.63,
+        "gold": 3820.3,
+        "silver": 45.98
       }
     ],
     "fx": [
-      {
-        "date": "11-12",
-        "usdkrw": 1336.26,
-        "dxy": 102.91,
-        "usdjpy": 159.73
-      },
       {
         "date": "11-13",
         "usdkrw": 1333.78,
@@ -717,21 +711,22 @@
       },
       {
         "date": "12-09",
-        "usdkrw": 1319.73,
-        "dxy": 104.58,
-        "usdjpy": 161.24
+        "usdkrw": 1317.26,
+        "dxy": 104.65,
+        "usdjpy": 160.73
+      },
+      {
+        "date": "12-10",
+        "usdkrw": 1319.44,
+        "dxy": 104.69,
+        "usdjpy": 161.09
       }
     ],
     "oil": [
       {
-        "date": "11-11",
-        "wti": 86.53,
-        "change": 0.0
-      },
-      {
         "date": "11-12",
         "wti": 88.74,
-        "change": 2.55
+        "change": 0.0
       },
       {
         "date": "11-13",
@@ -820,8 +815,13 @@
       },
       {
         "date": "12-09",
-        "wti": 82.91,
-        "change": 0.75
+        "wti": 82.01,
+        "change": -0.34
+      },
+      {
+        "date": "12-10",
+        "wti": 82.11,
+        "change": 0.12
       }
     ]
   },
@@ -859,24 +859,40 @@
     }
   },
   "humanities": {
-    "history_date": "2026-12-09",
+    "history_date": "2026-12-10",
     "history": {
-      "era": "395년 ~ 1071년 (834년)",
-      "region": "한국",
-      "year": "834년",
-      "title": "[834년] [한국] 신라, 백관의 복색 제도를 공포",
-      "summary": "834년 - 신라, 백관의 복색 제도를 공포",
+      "era": "1700년 ~ 1869년 (1853년)",
+      "region": "세계",
+      "year": "1853년",
+      "title": "[1853년] [세계] 러시아와 오스만투르크 사이에 크림 전쟁",
+      "summary": "1853년 - 러시아와 오스만투르크 사이에 크림 전쟁",
       "bullets": [
-        "발생 연대: 834년 (한국사)",
-        "신라, 백관의 복색 제도를 공포",
+        "발생 연대: 1853년 (세계사)",
+        "러시아와 오스만투르크 사이에 크림 전쟁",
         "당대 세력 균형 및 정치·경제적 제도 변화 반영"
       ],
-      "insight": "834년 한국사의 전개는 한반도 내부 정세와 동아시아 대외 관계의 흐름을 결정지은 핵심 분기점입니다.",
-      "ref_title": "위키백과 세계사 연표: 395년 ~ 1071년 (834년)",
-      "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#395%EB%85%84_~_1071%EB%85%84:~:text=834",
+      "insight": "1853년의 글로벌 사건은 당시 지역 경제와 문명 교류의 네트워크 구조를 변화시킨 중요한 분기점입니다.",
+      "ref_title": "위키백과 세계사 연표: 1700년 ~ 1869년 (1853년)",
+      "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1700%EB%85%84_~_1869%EB%85%84:~:text=1853",
       "d_day": "오늘"
     },
     "history_5d": [
+      {
+        "era": "1700년 ~ 1869년 (1853년)",
+        "region": "세계",
+        "year": "1853년",
+        "title": "[1853년] [세계] 러시아와 오스만투르크 사이에 크림 전쟁",
+        "summary": "1853년 - 러시아와 오스만투르크 사이에 크림 전쟁",
+        "bullets": [
+          "발생 연대: 1853년 (세계사)",
+          "러시아와 오스만투르크 사이에 크림 전쟁",
+          "당대 세력 균형 및 정치·경제적 제도 변화 반영"
+        ],
+        "insight": "1853년의 글로벌 사건은 당시 지역 경제와 문명 교류의 네트워크 구조를 변화시킨 중요한 분기점입니다.",
+        "ref_title": "위키백과 세계사 연표: 1700년 ~ 1869년 (1853년)",
+        "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1700%EB%85%84_~_1869%EB%85%84:~:text=1853",
+        "d_day": "오늘"
+      },
       {
         "era": "395년 ~ 1071년 (834년)",
         "region": "한국",
@@ -891,7 +907,7 @@
         "insight": "834년 한국사의 전개는 한반도 내부 정세와 동아시아 대외 관계의 흐름을 결정지은 핵심 분기점입니다.",
         "ref_title": "위키백과 세계사 연표: 395년 ~ 1071년 (834년)",
         "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#395%EB%85%84_~_1071%EB%85%84:~:text=834",
-        "d_day": "오늘"
+        "d_day": "D-1"
       },
       {
         "era": "1076년 ~ 1455년 (1438년)",
@@ -907,7 +923,7 @@
         "insight": "1438년의 글로벌 사건은 당시 지역 경제와 문명 교류의 네트워크 구조를 변화시킨 중요한 분기점입니다.",
         "ref_title": "위키백과 세계사 연표: 1076년 ~ 1455년 (1438년)",
         "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1076%EB%85%84_~_1455%EB%85%84:~:text=1438",
-        "d_day": "D-1"
+        "d_day": "D-2"
       },
       {
         "era": "1466년 ~ 1699년 (1610년)",
@@ -923,7 +939,7 @@
         "insight": "1610년 한국사의 전개는 한반도 내부 정세와 동아시아 대외 관계의 흐름을 결정지은 핵심 분기점입니다.",
         "ref_title": "위키백과 세계사 연표: 1466년 ~ 1699년 (1610년)",
         "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1466%EB%85%84_~_1699%EB%85%84:~:text=1610",
-        "d_day": "D-2"
+        "d_day": "D-3"
       },
       {
         "era": "1076년 ~ 1455년 (1127년)",
@@ -939,91 +955,138 @@
         "insight": "1127년의 글로벌 사건은 당시 지역 경제와 문명 교류의 네트워크 구조를 변화시킨 중요한 분기점입니다.",
         "ref_title": "위키백과 세계사 연표: 1076년 ~ 1455년 (1127년)",
         "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1076%EB%85%84_~_1455%EB%85%84:~:text=1127",
-        "d_day": "D-3"
-      },
-      {
-        "era": "1924년 ~ 1972년 (1930년)",
-        "region": "한국",
-        "year": "1930년",
-        "title": "[1930년] [한국] 한국독립당 결성",
-        "summary": "1930년 - 한국독립당 결성",
-        "bullets": [
-          "발생 연대: 1930년 (한국사)",
-          "한국독립당 결성",
-          "당대 세력 균형 및 정치·경제적 제도 변화 반영"
-        ],
-        "insight": "1930년 한국사의 전개는 한반도 내부 정세와 동아시아 대외 관계의 흐름을 결정지은 핵심 분기점입니다.",
-        "ref_title": "위키백과 세계사 연표: 1924년 ~ 1972년 (1930년)",
-        "ref_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EC%82%AC_%EC%97%B0%ED%91%9C#1924%EB%85%84_~_1972%EB%85%84:~:text=1930",
         "d_day": "D-4"
       }
     ],
     "polyglot": {
-      "theme": "언어 소통 (Q&A)",
-      "type": "기초",
-      "meaning": "Q: 영어 할 수 있나요? / A: 네, 조금 할 수 있어요.",
+      "theme": "일상생활: 수업",
+      "meaning": "오늘 수업 휴강이래.",
       "translations": {
         "en": {
           "code": "en-US",
           "name": "영어",
           "flag": "🇺🇸",
-          "text": "Do you speak English? - Yes, I speak a little.",
-          "roman": "두 유 스픽 잉글리시? - 예스, 아이 스픽 어 리틀."
+          "text": "Today's class has been cancelled.",
+          "roman": ""
         },
         "ja": {
           "code": "ja-JP",
           "name": "일본어",
           "flag": "🇯🇵",
-          "text": "英語を話せますか？ - はい、少し話せます。",
-          "roman": "에이고오 하나세마스 카? - 하이, 스코시 하나세마스."
+          "text": "今日の授業、休講になったんだって。",
+          "roman": "Kyō no jugyō, kyūkō ni natta n datte."
         },
         "zh": {
           "code": "zh-CN",
           "name": "중국어",
           "flag": "🇨🇳",
-          "text": "你会说英语吗？ - 是的，会说一点点。",
-          "roman": "니 후이 슈오 잉위 마? - 스더, 후이 슈오 이디엔디엔."
+          "text": "今天的课停课了。",
+          "roman": "Jīntiān de kè tíngkè le."
         },
         "fr": {
           "code": "fr-FR",
           "name": "프랑스어",
           "flag": "🇫🇷",
-          "text": "Parlez-vous anglais ? - Oui, je parle un peu.",
-          "roman": "파를레 부 앙글레? - 위, 즈 파를 앙 쁘."
+          "text": "Le cours d'aujourd'hui est annulé.",
+          "roman": ""
         },
         "de": {
           "code": "de-DE",
           "name": "독일어",
           "flag": "🇩🇪",
-          "text": "Sprechen Sie Englisch? - Ja, ein bisschen.",
-          "roman": "슈프레헨 지 엥글리쉬? - 야, 아인 비스헨."
+          "text": "Der heutige Unterricht fällt aus.",
+          "roman": ""
         },
         "es": {
           "code": "es-ES",
           "name": "스페인어",
           "flag": "🇪🇸",
-          "text": "¿Hablas inglés? - Sí, hablo un poco.",
-          "roman": "아블라스 잉글레스? - 시, 아블로 운 뽀꼬."
+          "text": "La clase de hoy se canceló.",
+          "roman": ""
         },
         "ar": {
           "code": "ar-SA",
           "name": "아랍어",
           "flag": "🇸🇦",
-          "text": "هل تتحدث الإنجليزية؟ - نعم، أتحدث قليلاً.",
-          "roman": "할 타타핫다술 인질리지야? - 나암, 아타핫다수 깔릴란."
+          "text": "تم إلغاء حصة اليوم الدراسية.",
+          "roman": "Tamma ilgā'u ḥiṣṣati al-yawmi ad-dirāsiyyah."
         },
         "ru": {
           "code": "ru-RU",
           "name": "러시아어",
           "flag": "🇷🇺",
-          "text": "Вы говорите по-английски? - Да, немного.",
-          "roman": "브이 가바리쩨 빠-앙글리스키? - 다, 니믄오가."
+          "text": "Сегодня занятия отменили.",
+          "roman": "Segodnya zanyatiya otmenili."
         }
       },
-      "pool_type": "기초",
+      "pool_type": "일상",
       "d_day": "오늘"
     },
     "polyglot_5d": [
+      {
+        "theme": "일상생활: 수업",
+        "meaning": "오늘 수업 휴강이래.",
+        "translations": {
+          "en": {
+            "code": "en-US",
+            "name": "영어",
+            "flag": "🇺🇸",
+            "text": "Today's class has been cancelled.",
+            "roman": ""
+          },
+          "ja": {
+            "code": "ja-JP",
+            "name": "일본어",
+            "flag": "🇯🇵",
+            "text": "今日の授業、休講になったんだって。",
+            "roman": "Kyō no jugyō, kyūkō ni natta n datte."
+          },
+          "zh": {
+            "code": "zh-CN",
+            "name": "중국어",
+            "flag": "🇨🇳",
+            "text": "今天的课停课了。",
+            "roman": "Jīntiān de kè tíngkè le."
+          },
+          "fr": {
+            "code": "fr-FR",
+            "name": "프랑스어",
+            "flag": "🇫🇷",
+            "text": "Le cours d'aujourd'hui est annulé.",
+            "roman": ""
+          },
+          "de": {
+            "code": "de-DE",
+            "name": "독일어",
+            "flag": "🇩🇪",
+            "text": "Der heutige Unterricht fällt aus.",
+            "roman": ""
+          },
+          "es": {
+            "code": "es-ES",
+            "name": "스페인어",
+            "flag": "🇪🇸",
+            "text": "La clase de hoy se canceló.",
+            "roman": ""
+          },
+          "ar": {
+            "code": "ar-SA",
+            "name": "아랍어",
+            "flag": "🇸🇦",
+            "text": "تم إلغاء حصة اليوم الدراسية.",
+            "roman": "Tamma ilgā'u ḥiṣṣati al-yawmi ad-dirāsiyyah."
+          },
+          "ru": {
+            "code": "ru-RU",
+            "name": "러시아어",
+            "flag": "🇷🇺",
+            "text": "Сегодня занятия отменили.",
+            "roman": "Segodnya zanyatiya otmenili."
+          }
+        },
+        "pool_type": "일상",
+        "d_day": "오늘"
+      },
       {
         "theme": "언어 소통 (Q&A)",
         "type": "기초",
@@ -1087,7 +1150,7 @@
           }
         },
         "pool_type": "기초",
-        "d_day": "오늘"
+        "d_day": "D-1"
       },
       {
         "theme": "일상생활: 수업",
@@ -1151,7 +1214,7 @@
           }
         },
         "pool_type": "일상",
-        "d_day": "D-1"
+        "d_day": "D-2"
       },
       {
         "theme": "안부 확인 (Q&A)",
@@ -1216,7 +1279,7 @@
           }
         },
         "pool_type": "기초",
-        "d_day": "D-2"
+        "d_day": "D-3"
       },
       {
         "theme": "일상생활: 수면",
@@ -1280,85 +1343,20 @@
           }
         },
         "pool_type": "일상",
-        "d_day": "D-3"
-      },
-      {
-        "theme": "소통 배려",
-        "type": "기초",
-        "meaning": "조금만 천천히 말씀해 주시겠어요?",
-        "translations": {
-          "en": {
-            "code": "en-US",
-            "name": "영어",
-            "flag": "🇺🇸",
-            "text": "Could you speak a little more slowly, please?",
-            "roman": "쿠쥬 스픽 어 리틀 모어 슬로우리, 플리즈?"
-          },
-          "ja": {
-            "code": "ja-JP",
-            "name": "일본어",
-            "flag": "🇯🇵",
-            "text": "もう少しゆっくり話していただけますか？",
-            "roman": "모- 스코시 윳쿠리 하나시테 이타다케마스 카?"
-          },
-          "zh": {
-            "code": "zh-CN",
-            "name": "중국어",
-            "flag": "🇨🇳",
-            "text": "请你说得稍微慢一点好吗？",
-            "roman": "칭 니 슈오 더 샤오웨이 만 이디엔 하오 마?"
-          },
-          "fr": {
-            "code": "fr-FR",
-            "name": "프랑스어",
-            "flag": "🇫🇷",
-            "text": "Pourriez-vous parler un peu plus lentement ?",
-            "roman": "푸리에 부 파를레 앙 쁘 플뤼 랑트망?"
-          },
-          "de": {
-            "code": "de-DE",
-            "name": "독일어",
-            "flag": "🇩🇪",
-            "text": "Könnten Sie bitte etwas langsamer sprechen?",
-            "roman": "켠텐 지 비테 에트바스 랑자머 슈프레헨?"
-          },
-          "es": {
-            "code": "es-ES",
-            "name": "스페인어",
-            "flag": "🇪🇸",
-            "text": "¿Podría hablar un poco más despacio, por favor?",
-            "roman": "뽀드리아 아블라르 운 뽀꼬 마스 데스파시오, 뽀르 파보르?"
-          },
-          "ar": {
-            "code": "ar-SA",
-            "name": "아랍어",
-            "flag": "🇸🇦",
-            "text": "هل يمكنك التحدث ببطء أكثر من فضلك؟",
-            "roman": "할 윰키누카 앗타핫두스 비부틴 악사르 민 파들릭?"
-          },
-          "ru": {
-            "code": "ru-RU",
-            "name": "러시아어",
-            "flag": "🇷🇺",
-            "text": "Говорите, пожалуйста, помедленнее.",
-            "roman": "가바리쩨, 빠잘루이스타, 빠메들린녜예."
-          }
-        },
-        "pool_type": "기초",
         "d_day": "D-4"
       }
     ],
     "philosophy": {
-      "thinker": "토머스 홉스 (Thomas Hobbes)",
-      "era": "17세기 영국 내란기",
-      "concept": "리바이어던(Leviathan)과 자연상태",
-      "quote": "“공통의 권력이 없는 곳에는 법도 없고, 법이 없는 곳에는 불의도 없다.”",
+      "thinker": "손자 (孫子)",
+      "era": "기원전 6세기 춘추시대 중국",
+      "concept": "부전이굴인지병 (不戰而屈人之兵)",
+      "quote": "“백 번 싸워 백 번 이기는 것이 최선이 아니요, 싸우지 않고 적을 굴복시키는 것이 최선이다.”",
       "bullets": [
-        "강력한 중앙 권력이 부재할 때 사회는 '만인에 대한 만인의 투쟁' 상태로 전락",
-        "자기 보존의 본능을 지닌 개인들이 평화와 안보를 위해 권력을 국가(리바이어던)에 양도하는 사회계약설",
-        "주권의 통일성과 질서 유지가 자유보다 선행하는 최고의 정치적 가치임을 규정"
+        "국력의 전면적 소모를 초래하는 정면충돌(전쟁)을 피하고 지략과 외교로 승기를 굳히는 모공(謀攻)",
+        "적을 알고 나를 알면 백 번 싸워도 위태롭지 않다는 철저한 정보력(Intelligence) 우위",
+        "형세에 따라 물처럼 유연하게 형태를 바꾸는 비대칭 전략의 추구"
       ],
-      "application": "세계 정부가 없는 무정부적(Anarchic) 국제 질서에서 각국이 군사력과 경제 안보를 자급화하려는 자조(Self-help) 메커니즘을 규명합니다."
+      "application": "출혈 가격 경쟁을 피하고, 생태계 락인(Lock-in)과 우회 기술 개발을 통해 시장을 선점하는 기업 전략의 핵심 근거가 됩니다."
     }
   },
   "trends": {
@@ -1417,53 +1415,53 @@
     "namu_rank": [
       {
         "rank": 1,
-        "title": "조희대 탄핵 반대",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EB%B0%98%EB%8C%80"
+        "title": "한준호 후보자 자료 준비 중",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%9B%84%EB%B3%B4%EC%9E%90%20%EC%9E%90%EB%A3%8C%20%EC%A4%80%EB%B9%84%20%EC%A4%91"
       },
       {
         "rank": 2,
-        "title": "정청래, 김민석 사과에 소도 웃다",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%A0%95%EC%B2%AD%EB%9E%98%2C%20%EA%B9%80%EB%AF%BC%EC%84%9D%20%EC%82%AC%EA%B3%BC%EC%97%90%20%EC%86%8C%EB%8F%84%20%EC%9B%83%EB%8B%A4"
+        "title": "홍창기 꿈 상위타선 완성",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%ED%99%8D%EC%B0%BD%EA%B8%B0%20%EA%BF%88%20%EC%83%81%EC%9C%84%ED%83%80%EC%84%A0%20%EC%99%84%EC%84%B1"
       },
       {
         "rank": 3,
-        "title": "北 동해상으로 발사",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%E5%8C%97%20%EB%8F%99%ED%95%B4%EC%83%81%EC%9C%BC%EB%A1%9C%20%EB%B0%9C%EC%82%AC"
+        "title": "이상민 14일 선고",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%9D%B4%EC%83%81%EB%AF%BC%2014%EC%9D%BC%20%EC%84%A0%EA%B3%A0"
       },
       {
         "rank": 4,
-        "title": "이스라엘 UTJ 연정 합류",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%9D%B4%EC%8A%A4%EB%9D%BC%EC%97%98%20UTJ%20%EC%97%B0%EC%A0%95%20%ED%95%A9%EB%A5%98"
+        "title": "안창호 위원장 사퇴촉구",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%95%88%EC%B0%BD%ED%98%B8%20%EC%9C%84%EC%9B%90%EC%9E%A5%20%EC%82%AC%ED%87%B4%EC%B4%89%EA%B5%AC"
       },
       {
         "rank": 5,
-        "title": "아파트",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%95%84%ED%8C%8C%ED%8A%B8"
+        "title": "조희대 탄핵안 표결",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%95%88%20%ED%91%9C%EA%B2%B0"
       },
       {
         "rank": 6,
-        "title": "해킹",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%ED%95%B4%ED%82%B9"
+        "title": "리벤지 드레스",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EB%A6%AC%EB%B2%A4%EC%A7%80%20%EB%93%9C%EB%A0%88%EC%8A%A4"
       },
       {
         "rank": 7,
-        "title": "이규한",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%9D%B4%EA%B7%9C%ED%95%9C"
+        "title": "수능 부정행위 심의 연장",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%88%98%EB%8A%A5%20%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84%20%EC%8B%AC%EC%9D%98%20%EC%97%B0%EC%9E%A5"
       },
       {
         "rank": 8,
-        "title": "국가창업시대 전략",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B5%AD%EA%B0%80%EC%B0%BD%EC%97%85%EC%8B%9C%EB%8C%80%20%EC%A0%84%EB%9E%B5"
+        "title": "구제역",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B5%AC%EC%A0%9C%EC%97%AD"
       },
       {
         "rank": 9,
-        "title": "이랜드 광주 무승부",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EC%9D%B4%EB%9E%9C%EB%93%9C%20%EA%B4%91%EC%A3%BC%20%EB%AC%B4%EC%8A%B9%EB%B6%80"
+        "title": "11월 가계대출 증가",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=11%EC%9B%94%20%EA%B0%80%EA%B3%84%EB%8C%80%EC%B6%9C%20%EC%A6%9D%EA%B0%80"
       },
       {
         "rank": 10,
-        "title": "남승민",
-        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EB%82%A8%EC%8A%B9%EB%AF%BC"
+        "title": "김일동 차장 임명",
+        "link": "https://search.naver.com/search.naver?ssc=tab.news.all&where=news&sm=tab_jum&query=%EA%B9%80%EC%9D%BC%EB%8F%99%20%EC%B0%A8%EC%9E%A5%20%EC%9E%84%EB%AA%85"
       }
     ],
     "youtube_popular": [
@@ -1471,31 +1469,31 @@
         "rank": 1,
         "title": "Pastel",
         "channel": "LEE MU JIN - Topic",
-        "views": "15만회",
+        "views": "19만회",
         "thumb": "https://i.ytimg.com/vi/o_iqqiJFSyY/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=o_iqqiJFSyY"
       },
       {
         "rank": 2,
-        "title": "와.. 이건 진짜 소름 돋았습니다... ≪어벤져스: 둠스데이≫ 새로운 예고편 클립 분석 & 떡밥 총정리",
+        "title": "와.. 스파이더맨 어셈블ㄷㄷㄷ ≪스파이더맨: 비욘드 더 유니버스≫ 공식 예고편 모든 떡밥 분석 총정리",
         "channel": "무비띵크_Movie Think",
-        "views": "164만회",
-        "thumb": "https://i.ytimg.com/vi/Tu6vheGR9e4/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=Tu6vheGR9e4"
+        "views": "29만회",
+        "thumb": "https://i.ytimg.com/vi/QcBnYpk1VRk/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=QcBnYpk1VRk"
       },
       {
         "rank": 3,
-        "title": "미드가 페이커에서 김민교가 된 톰 감독님｜SLL EP.01",
+        "title": "스크림 보다가 결국 터져버린 톰 감독님..｜SLL EP.02",
         "channel": "튜브김민교",
-        "views": "92만회",
-        "thumb": "https://i.ytimg.com/vi/VKgM3TR0bds/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=VKgM3TR0bds"
+        "views": "59만회",
+        "thumb": "https://i.ytimg.com/vi/LO8YUIyDTg4/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=LO8YUIyDTg4"
       },
       {
         "rank": 4,
         "title": "현서 (HYUN SEO) - 사랑했잖아 (Feat. 장예찬 (YECHAN))",
         "channel": "현서인데요",
-        "views": "10만회",
+        "views": "13만회",
         "thumb": "https://i.ytimg.com/vi/kW6aIIJI5O0/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=kW6aIIJI5O0"
       },
@@ -1503,47 +1501,47 @@
         "rank": 5,
         "title": "[고질라 X 콩: 슈퍼노바] 1차 예고편",
         "channel": "Warner Bros. Korea",
-        "views": "58만회",
+        "views": "100만회",
         "thumb": "https://i.ytimg.com/vi/dqxmkJU2FA8/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=dqxmkJU2FA8"
       },
       {
         "rank": 6,
-        "title": "리뷰 1000개 중 999개가 극찬?????≪혼자 당근 17000개 뽑는 게임≫",
-        "channel": "혜안",
-        "views": "79만회",
-        "thumb": "https://i.ytimg.com/vi/wF3ujtushFM/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=wF3ujtushFM"
+        "title": "[ 불도그 LIVE 생방송 12/9 ] 리니지 클래식 신섭 이문주패러왓습니다. 전말로안해요",
+        "channel": "불도그",
+        "views": "35만회",
+        "thumb": "https://i.ytimg.com/vi/OCruYVarWGw/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=OCruYVarWGw"
       },
       {
         "rank": 7,
-        "title": "Deep White",
-        "channel": "Jin Young - Topic",
-        "views": "5만회",
-        "thumb": "https://i.ytimg.com/vi/-phHkuvt2N4/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=-phHkuvt2N4"
+        "title": "TAEYEON 태연 'Unspecial' Live Clip",
+        "channel": "TAEYEON Official",
+        "views": "51만회",
+        "thumb": "https://i.ytimg.com/vi/cBb54DSFt9U/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=cBb54DSFt9U"
       },
       {
         "rank": 8,
-        "title": "[스파이더맨: 비욘드 더 유니버스] 티저 예고편",
-        "channel": "소니픽쳐스코리아",
-        "views": "78만회",
-        "thumb": "https://i.ytimg.com/vi/ZW6yxa1uVLw/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=ZW6yxa1uVLw"
+        "title": "《고질라 X 콩: 슈퍼노바》 영화 떴다ㄷㄷ🔥 마블 \"어벤져스: 둠스데이\"를 소꿉놀이로 만드는, 초대형 우주 몬스터버스 괴수 전쟁 🔥예고편 최초공개🔥",
+        "channel": "엘플릭스 [LPLIX]",
+        "views": "44만회",
+        "thumb": "https://i.ytimg.com/vi/_OX8rfM6KNk/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=_OX8rfM6KNk"
       },
       {
         "rank": 9,
-        "title": "찐텐 싸움 후.. 확 달라진 경기력, \"싸워야 강해지는 팀\"  | 2026 SLL WINTER EP.05",
-        "channel": "스맵",
-        "views": "45만회",
-        "thumb": "https://i.ytimg.com/vi/9cFAjZBQCT8/mqdefault.jpg",
-        "link": "https://www.youtube.com/watch?v=9cFAjZBQCT8"
+        "title": "\"전 SLL 우승했으니까 제 말이 맞죠\" 합숙 첫날부터 애디식 운영에 멘탈이 터진 리헨즈..?  【2026 SLL Winter Ep.01】",
+        "channel": "이상호",
+        "views": "28만회",
+        "thumb": "https://i.ytimg.com/vi/FA8ZAvXGKEM/mqdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=FA8ZAvXGKEM"
       },
       {
         "rank": 10,
         "title": "FOREVER FOR RIVER (BLUE HOUR)",
         "channel": "KIMMUSEUM - Topic",
-        "views": "15만회",
+        "views": "17만회",
         "thumb": "https://i.ytimg.com/vi/YtJZUTNCie0/mqdefault.jpg",
         "link": "https://www.youtube.com/watch?v=YtJZUTNCie0"
       }
